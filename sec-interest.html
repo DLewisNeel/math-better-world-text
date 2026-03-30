@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Interest and Time</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<script>
+var runestoneMathReady = new Promise((resolve) => window.rsMathReady = resolve);
+window.MathJax = {
+  "tex": {
+    "inlineMath": [
+      [
+        "\\(",
+        "\\)"
+      ]
+    ],
+    "tags": "none",
+    "tagSide": "right",
+    "tagIndent": ".8em",
+    "packages": {
+      "[+]": [
+        "base",
+        "extpfeil",
+        "ams",
+        "amscd",
+        "color",
+        "newcommand",
+        "knowl"
+      ]
+    }
+  },
+  "options": {
+    "ignoreHtmlClass": "tex2jax_ignore|ignore-math",
+    "processHtmlClass": "process-math"
+  },
+  "chtml": {
+    "scale": 0.98,
+    "mtextInheritFont": true
+  },
+  "loader": {
+    "load": [
+      "input/asciimath",
+      "[tex]/extpfeil",
+      "[tex]/amscd",
+      "[tex]/color",
+      "[tex]/newcommand",
+      "[pretext]/mathjaxknowl3.js"
+    ],
+    "paths": {
+      "pretext": "_static/pretext/js/lib"
+    }
+  },
+  "startup": {
+    pageReady() {
+      return MathJax.startup.defaultPageReady().then(function () {
+      console.log("in ready function");
+      rsMathReady();
+      }
+    )}
+  }
+};
+</script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta property="book:title" content="Mathematics against the Murder of the World">
+<meta property="book:author" content="David Neel">
+<script src="_static/pretext/js/lib/jquery.min.js"></script><script src="_static/pretext/js/lib/jquery.sticky.js"></script><script src="_static/pretext/js/lib/jquery.espy.min.js"></script><script src="_static/pretext/js/pretext.js"></script><script src="_static/pretext/js/pretext_add_on.js?x=1"></script><script src="_static/pretext/js/user_preferences.js"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '7.12.2';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.d2d4c56cb9826035.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.a4a209ed3a55c515.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.b12a7b3f0773ebcd.css">
+<script src="_static/pretext/js/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/pretext_search.js"></script><script src="_static/pretext/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body id="mathbetterworld" class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead"><div class="ptx-banner"><div class="title-container">
+<h1 class="heading"><a href="radical-math-for-change.html"><span class="title">Mathematics against the Murder of the World</span> <span class="subtitle">Quantitative Reasoning and the Hidden</span></a></h1>
+<p class="byline">David Neel</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="searchbox">
+<div class="searchwidget"><button id="searchbutton" class="searchbutton button" type="button" title="Search book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<div id="searchresultsplaceholder" class="searchresultsplaceholder" style="display: none">
+<div class="search-results-controls">
+<input aria-label="Search term" id="ptxsearch" class="ptxsearch" type="text" name="terms" placeholder="Search term"><button title="Close search" id="closesearchresults" class="closesearchresults"><span class="material-symbols-outlined">close</span></button>
+</div>
+<h2 class="search-results-heading">Search Results: </h2>
+<div id="searchempty" class="searchempty"><span>No results.</span></div>
+<ol id="searchresults" class="searchresults"></ol>
+</div>
+</div>
+<span class="nav-other-controls"><button id="light-dark-button" class="light-dark-button button" title="Dark Mode"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span class="name">Dark Mode</span></button></span><span class="treebuttons"><a class="previous-button button" href="ch-financial-math.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-financial-math.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-loans.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" class="ptx-sidebar"><nav id="ptx-toc" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-intro.html" class="internal"><span class="codenumber">1</span> <span class="title">Introduction: What is this for?</span></a></div></li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-preliminaries.html" class="internal"><span class="codenumber">2</span> <span class="title">Some Preliminary Concepts</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-percent-proportion.html" class="internal"><span class="codenumber">3</span> <span class="title">Percentages and Proportionality</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-proportion.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Proportion</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-proportion.html#exercises-proportions" class="internal"><span class="codenumber">3.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-percent.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Percent</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-percent.html#subsec-general-fact" class="internal"><span class="codenumber">3.2.1</span> <span class="title">A Useful General Fact about Percents and Proportions</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-percent.html#exercises-percent" class="internal"><span class="codenumber">3.2.2</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-democracy-representation.html" class="internal"><span class="codenumber">4</span> <span class="title">Democracy and Proportional Representation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-hamilton-jefferson.html" class="internal"><span class="codenumber">4.1</span> <span class="title">The Hamilton and Jefferson Methods of Apportionment</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-hamilton-jefferson.html#subsec-hamilton" class="internal"><span class="codenumber">4.1.1</span> <span class="title">The Hamilton Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-hamilton-jefferson.html#subsec-jefferson" class="internal"><span class="codenumber">4.1.2</span> <span class="title">The Jefferson Method</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-hamilton-jefferson.html#exercises-hamilton-jefferson" class="internal"><span class="codenumber">4.1.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-representation-paradoxes.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Paradoxes</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-representation-paradoxes.html#subsec-alabama-paradox" class="internal"><span class="codenumber">4.2.1</span> <span class="title">The Alabama Paradox</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-representation-paradoxes.html#subsec-population-paradox" class="internal"><span class="codenumber">4.2.2</span> <span class="title">The Population Paradox</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-representation-paradoxes.html#subsec-new-state-paradox" class="internal"><span class="codenumber">4.2.3</span> <span class="title">The New State Paradox</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-webster-huntington.html" class="internal"><span class="codenumber">4.3</span> <span class="title">The Webster and Huntington-Hill Methods of Apportionment</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-webster-huntington.html#subsec-webster" class="internal"><span class="codenumber">4.3.1</span> <span class="title">The Webster Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-webster-huntington.html#subsec-huntington-hill" class="internal"><span class="codenumber">4.3.2</span> <span class="title">The Huntington-Hill Method</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-webster-huntington.html#exercises-webster-huntington" class="internal"><span class="codenumber">4.3.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-weighted-voting.html" class="internal"><span class="codenumber">5</span> <span class="title">Power in Weighted Voting Systems</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="formalizing-weighted.html" class="internal"><span class="codenumber">5.1</span> <span class="title">A Motivating Example and Formalizing Weighted Voting</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-no-power.html" class="internal"><span class="codenumber">5.2</span> <span class="title">The Power of No</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-yes-power.html" class="internal"><span class="codenumber">5.3</span> <span class="title">The Power of Yes</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-voting-methods.html" class="internal"><span class="codenumber">6</span> <span class="title">Avoiding Democratic Distortion: Voting Methods</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-voting-notation.html" class="internal"><span class="codenumber">6.1</span> <span class="title">The Will of the Voters</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-bad-voting.html" class="internal"><span class="codenumber">6.2</span> <span class="title">What Can Go Wrong?</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-fairness-criteria.html" class="internal"><span class="codenumber">6.3</span> <span class="title">Four Ideas of Fairness</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-fairness-criteria.html#subsec-static-fairness" class="internal"><span class="codenumber">6.3.1</span> <span class="title">Static Fairness Criteria</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-fairness-criteria.html#subsec-dynamic-fairness" class="internal"><span class="codenumber">6.3.2</span> <span class="title">Dynamic Fairness Criteria</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-voting-methods.html" class="internal"><span class="codenumber">6.4</span> <span class="title">Four Voting Methods</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-voting-methods.html#subsec-plurality" class="internal"><span class="codenumber">6.4.1</span> <span class="title">The Plurality Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-voting-methods.html#subsec-instant-runoff" class="internal"><span class="codenumber">6.4.2</span> <span class="title">Instant Runoff Voting Method</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-methods-and-fairness.html" class="internal"><span class="codenumber">6.5</span> <span class="title">The Satisfaction of Fairness Criteria by Voting Methods</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-gerrymandering.html" class="internal"><span class="codenumber">7</span> <span class="title">Distortion of Representation: Gerrymandering</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-gerry-motivation.html" class="internal"><span class="codenumber">7.1</span> <span class="title">What Would Distortion Look like?</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-gerry-wasted.html" class="internal"><span class="codenumber">7.2</span> <span class="title">One View on Distortion: Wasted Votes</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-gerry-howto.html" class="internal"><span class="codenumber">7.3</span> <span class="title">Distorting on Purpose: How to Gerrymander</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gerry-howto.html#subsec-gerrypacking" class="internal"><span class="codenumber">7.3.1</span> <span class="title">How to Pack</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gerry-howto.html#subsec-gerrycracking" class="internal"><span class="codenumber">7.3.2</span> <span class="title">How to Crack</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-gerry-analysis.html" class="internal"><span class="codenumber">7.4</span> <span class="title">Another View on Distortion: Naturality</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch-financial-math.html" class="internal"><span class="codenumber">8</span> <span class="title">Financial Mathematics</span></a></div>
+<ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec-interest.html" class="internal"><span class="codenumber">8.1</span> <span class="title">Interest and Time</span></a></div>
+<ul class="structural toc-item-list active">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-interest.html#subsec-first-interest-example" class="internal"><span class="codenumber">8.1.1</span> <span class="title">A First Example</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-interest.html#subsec-simple-interest" class="internal"><span class="codenumber">8.1.2</span> <span class="title">Simple Interest</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-interest.html#subsec-compound-interest" class="internal"><span class="codenumber">8.1.3</span> <span class="title">Compound Interest</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-interest.html#subsec-apr-compound" class="internal"><span class="codenumber">8.1.4</span> <span class="title">APR and Compound Interest</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-interest.html#exercises-interest" class="internal"><span class="codenumber">8.1.4</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-interest.html#subsec-yield" class="internal"><span class="codenumber">8.1.5</span> <span class="title">Annual Yield</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-loans.html" class="internal"><span class="codenumber">8.2</span> <span class="title">Understanding Loans</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-loans.html#subsec-single-payment" class="internal"><span class="codenumber">8.2.1</span> <span class="title">Single Payment Loans</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-loans.html#subsec-interest-payment" class="internal"><span class="codenumber">8.2.2</span> <span class="title">Making Interest Payments Along the Way</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-time-value.html" class="internal"><span class="codenumber">8.3</span> <span class="title">The Time Value of Money</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-time-value.html#exercises-time-value-money" class="internal"><span class="codenumber">8.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-amortized-loans.html" class="internal"><span class="codenumber">8.4</span> <span class="title">Amortized Loans</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-amortized-loans.html#subsec-level-payment-loans" class="internal"><span class="codenumber">8.4.1</span> <span class="title">Level Payment Loans</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-amortized-loans.html#exercises-level-payment-loans" class="internal"><span class="codenumber">8.4.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-amortized-loans.html#subsec-loan-balance" class="internal"><span class="codenumber">8.4.2</span> <span class="title">Outstanding Loan Balance During the Loan Term</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-amortized-loans.html#subsec-loan-refinance" class="internal"><span class="codenumber">8.4.3</span> <span class="title">How and Why to Refinance a Loan</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-sets-logic-intersection.html" class="internal"><span class="codenumber">9</span> <span class="title">The Intersction of Logic and Sets</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-historical-introduction.html" class="internal"><span class="codenumber">9.1</span> <span class="title">Intersectionality in Context</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-probability.html" class="internal"><span class="codenumber">10</span> <span class="title">How Likely is Some Occurrence?</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-gambling-history.html" class="internal"><span class="codenumber">10.1</span> <span class="title">Fermat and Pascal: Fleeing the Cops</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-equally-likely.html" class="internal"><span class="codenumber">10.2</span> <span class="title">Equally Likely Outcomes</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-counting-techniques.html" class="internal"><span class="codenumber">10.3</span> <span class="title">Counting Techniques</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-conditional.html" class="internal"><span class="codenumber">10.4</span> <span class="title">Multi-Stage Processes and Probability</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-marx-models.html" class="internal"><span class="codenumber">11</span> <span class="title">Marx and his Mathematical Models</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-statistics.html" class="internal"><span class="codenumber">12</span> <span class="title">Statistics: Summarizing and Hypothesizing</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-section"><div class="toc-title-box"><a href="ch-statistics-2.html" class="internal"><span class="codenumber">12.1</span> <span class="title">A Dizzyingly Complex World</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-expected-value.html" class="internal"><span class="codenumber">13</span> <span class="title">Average Outcomes of Uncertain Processes</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-expected-value.html" class="internal"><span class="codenumber">13.1</span> <span class="title">Expected Value</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-expected-applications.html" class="internal"><span class="codenumber">13.2</span> <span class="title">Applications of Expected Value</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-expected-applications.html#subsec-fair-games" class="internal"><span class="codenumber">13.2.1</span> <span class="title">When is a Game of Chance Fair?</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-expected-applications.html#subsec-pooled-risk" class="internal"><span class="codenumber">13.2.2</span> <span class="title">How to Plan for Pooled Risk</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="app-counting.html" class="internal"><span class="codenumber">A</span> <span class="title">Counting Techniques</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="app-set-theory.html" class="internal"><span class="codenumber">B</span> <span class="title">The Idea of a Set</span></a></div></li>
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="backmatter-4.html" class="internal"><span class="title">Colophon</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="section" id="sec-interest"><h2 class="heading hide-type">
+<span class="type">Section</span><span class="space"> </span><span class="codenumber">8.1</span><span class="space"> </span><span class="title">Interest and Time</span>
+</h2>
+<section class="introduction" id="sec-interest-2"><div class="para" id="sec-interest-2-1">We will take the idea of money as given, though, again, one must keep in mind that it is only a contingent set of human practices that allow it to so thoroughly organize our lives.<div class="autopermalink" data-description="Paragraph"><a href="#sec-interest-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-interest-2-2">Once money is posited as part of the system, as a sort of universal unit of exchange that can provide access to goods and services, necessary and frivolous alike, the issue of time also presents itself. Specifically, how does (or should?) time and money interact. One way is that you do or will eventually trade away part of your life to your boss, a portion of each of your finite number of days, in exchange for money. This money can, in theory, then be used to provide food and shelter and medical care to you and those you love.<div class="autopermalink" data-description="Paragraph"><a href="#sec-interest-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-interest-2-3">Throughout this book, we have often found ourselves in pursuit of equivalents. (Or “equivalence”.) Here we find another needed pursuit: suppose you need money right now and someone else has that money. Further, that person does not need the money they have for use right now. They could give the money to you for you to use for the needed food or housing or medical care. They might ask only for the same amount of money in return at some future (specified or unspecified) date. This rarely occurs. Generally, a larger amount of future money is expected in return.<div class="autopermalink" data-description="Paragraph"><a href="#sec-interest-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-interest-2-4">There are a variety of reasons that might be given for this expectation. We might even view some of them as, more or less, reasonable. What we must never do is lose sight of the fact that any such reason runs the risk of becoming so encrusted, even completely obscured by habit and privilege, that it becomes an item of faith upon which the lives and well-being of vulnerable people will be sacrificed without hesitation.<div class="autopermalink" data-description="Paragraph"><a href="#sec-interest-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-interest-2-5">So let us present the reasons that the future repayment might be expected to be larger than the original loan amount, wary and with full awareness of the ways these reasons can be used to justify privation, want, and exploitation of vulnerable persons.<div class="autopermalink" data-description="Paragraph"><a href="#sec-interest-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-interest-2-6">
+<ul class="disc" id="sec-interest-2-6-1">
+<li id="sec-interest-2-6-1-1">
+<div class="para" id="sec-interest-2-6-1-1-1">Risk: the borrower may not pay the agreed future amount, either because they will not or cannot. Thus, the creditor should be compensated for taking this risk and the amount repaid should be larger than that loaned.<div class="autopermalink" data-description="Paragraph"><a href="#sec-interest-2-6-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item"><a href="#sec-interest-2-6-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="sec-interest-2-6-1-2">
+<div class="para" id="sec-interest-2-6-1-2-1">Lost access to the loaned money: the creditor no longer has the use of the loaned money in the interval between loaning it and being repaid. Thus, the creditor should be compensated for this decrease in their financial autonomy and the amount repaid should be larger than that loaned.<div class="autopermalink" data-description="Paragraph"><a href="#sec-interest-2-6-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item"><a href="#sec-interest-2-6-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="sec-interest-2-6-1-3">
+<div class="para" id="sec-interest-2-6-1-3-1">Inflation: historically, on average, the value of money has a tendency to decrease. This means a dollar now tends to be able to purchase more than a dollar in a month or a year or a decade. (when I was a teen, it cost $7 to see an evening movie. Nowadays, a teen would watch it free via torrent on their phone. But if they went to the theater to see an evening movie it would cost around $15.) Since a dollar now will (usually) buy less than a dollar in the future, the creditor should be compensated to mitigate this decay in purchasing power and the amount repaid should be larger than that loaned.<div class="autopermalink" data-description="Paragraph"><a href="#sec-interest-2-6-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item"><a href="#sec-interest-2-6-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec-interest-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="subsection" id="subsec-first-interest-example"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">8.1.1</span><span class="space"> </span><span class="title">A First Example</span>
+</h3>
+<details id="ex-time-interest" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.1.1</span><span class="period">.</span><span class="space"> </span><span class="title">Interest: Borrowing and Repaying.</span>
+</h4></summary><article class="example example-like knowl__content"><div class="para" id="ex-time-interest-2">Mary needs $100 to buy food for her four children. Richard has $100 he is not using and will not need for a month. He agrees to loan Mary money to feed her children as long as she will pay him back an extra 10% at the end of the month. Mary has little choice but to agree.<div class="autopermalink" data-description="Paragraph"><a href="#ex-time-interest-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-time-interest-3">
+<div class="para">How much does Mary pay at the end of the month? We know from what we learned in <a href="ch-percent-proportion.html" class="internal" title="Chapter 3: Percentages and Proportionality">Chapter 3</a> that 10% of $100 is:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ch-percent-proportion.html">
+\begin{equation*}
+(0.10)(100)=10
+\end{equation*}
+</div>
+<div class="para">So Mary will repay the original $100 plus the extra $10 for a total of $110. We call the $10 the <dfn class="terminology">interest</dfn>. We call the 10% the <dfn class="terminology">interest rate</dfn> for the period of one month.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-time-interest-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Example 8.1.1: Interest: Borrowing and Repaying"><a href="#ex-time-interest" title="Copy heading and permalink for Example 8.1.1: Interest: Borrowing and Repaying" aria-label="Copy heading and permalink for Example 8.1.1: Interest: Borrowing and Repaying">🔗</a></div></article></details><div class="autopermalink" data-description="Subsection 8.1.1: A First Example"><a href="#subsec-first-interest-example" title="Copy heading and permalink for Subsection 8.1.1: A First Example" aria-label="Copy heading and permalink for Subsection 8.1.1: A First Example">🔗</a></div></section><section class="subsection" id="subsec-simple-interest"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">8.1.2</span><span class="space"> </span><span class="title">Simple Interest</span>
+</h3>
+<div class="para" id="subsec-simple-interest-2">Suppose you were to put money into a savings account at some financial institution. You should think of this as you giving a loan to this institution. We are often trained or expected to think of this as the institution doing us the favor of protecting our money. It is true that a bank tends to be more difficult to rob than a person with cash. But the more important aspect of this exchange is that you are granting the institution the use of that money for some period of time until you take it out of the institution again. Thus, according to the logic described above, the institution should pay you some interest for the use of this money. (We will later discuss what benefit this has for the institution and what “use” might mean in this context.)<div class="autopermalink" data-description="Paragraph"><a href="#subsec-simple-interest-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-simple-interest-3">
+<div class="para">Suppose you place $1000 into this institution, which agrees to pay you a 1% interest payment on this amount for each month that you leave it in the bank. This interest payment would thus be:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+(0.01)(1000)=10
+\end{equation*}
+</div>
+<div class="para">That is, the bank would pay you $10 at the end of the first month. If you left the $1000 in the bank for another month, you would be given another $10 payment by the bank. And so on.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-simple-interest-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-simple-interest-4">This approach to the practice is called <dfn class="terminology">simple interest</dfn> and we would say you were earning monthly 1% simple interest. We can even form a simple formula to summarize this situation. If you deposit some amount <span class="process-math">\(P_0\)</span> earning a per time period simple interest rate of <span class="process-math">\(r\)</span> for <span class="process-math">\(n\)</span> of these time periods, how much money, <span class="process-math">\(P\text{,}\)</span> would you now be entitled to withdraw from the bank?<div class="autopermalink" data-description="Paragraph"><a href="#subsec-simple-interest-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-simple-interest-5">
+<div class="para">You would be entitled to:</div>
+<div class="displaymath process-math" id="subsec-simple-interest-5-1">
+\begin{equation}
+P=P_0+(n)(r)(P_0)=P_0+nrP_0=P_0(1+nr)\tag{8.1.1}
+\end{equation}
+</div>
+<div class="para">This is worth thinking through. But it should not be too confusing. Each time period that passes, the bank must give us a new amount based on a percentage of the <em class="emphasis">original</em> deposit, which is <span class="process-math">\(P_0\text{.}\)</span> That amount is the same every time, <span class="process-math">\(r \times P_0\text{.}\)</span> So if it has been paid <span class="process-math">\(n\)</span> times? Then <span class="process-math">\(n \times r \times P_0\)</span> has been added to the original amount of <span class="process-math">\(P_0\text{.}\)</span> The other forms are all merely algebraic adjustments.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-simple-interest-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-simple-interest" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.1.2</span><span class="period">.</span><span class="space"> </span><span class="title">An Example of Simple Interest.</span>
+</h4></summary><article class="example example-like knowl__content"><div class="para" id="ex-simple-interest-2-1">Marty places $600 into a bank which will pay them 4% simple interest every two months. How much money can Marty take out of this account if they leave it in the bank for eight months?<div class="autopermalink" data-description="Paragraph"><a href="#ex-simple-interest-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-simple-interest-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para logical" id="ex-simple-interest-3-1">
+<div class="displaymath process-math">
+\begin{equation*}
+P=600(1+(0.04)(4))=696
+\end{equation*}
+</div>
+<div class="para">That is, $696.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-simple-interest-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.1.2.1"><a href="#ex-simple-interest-3" title="Copy heading and permalink for Answer 8.1.2.1" aria-label="Copy heading and permalink for Answer 8.1.2.1">🔗</a></div>
+</div></details><details id="ex-simple-interest-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para" id="ex-simple-interest-4-1">In one sense, we are simply plugging in the appropriate values of the variables. Since $600 is deposited, this means that <span class="process-math">\(P_0=600\text{.}\)</span> Since the simple interest rate for every two months is 4%, we have <span class="process-math">\(r=0.04\text{.}\)</span> We must be slightly careful with the eight months, but if the money is in the bank for eight months and the period for paying interest is two months then because <span class="process-math">\(\frac{8}{2}=4\)</span> we know that the interest will be paid four times. That is, <span class="process-math">\(n=4\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#ex-simple-interest-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-simple-interest-4-2">
+<div class="para">We can also think it through chronologically, to help us develop our intuition about money and its relationship to time in such situations as this. With simple interest, the interest payment is the same every time so we can simply compute what that payment is. In this case, 4% of $600 is <span class="process-math">\((0.04)(600)=24\text{.}\)</span> So every two months, Marty gets $24 added to their account. This happens four times: after two months, after four months, after six months, and after eight months. So the total will be:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+600+24+24+24+24=600+(4)(24)=600+96=696
+\end{equation*}
+</div>
+<div class="para">All the formula has done is to somewhat automate this thinking for us. It may not matter much in a case like this with only a few interest payments, but if we were considering hourly interest payments that were adding up over the course of decades, we might be rather grateful to relinquish the payment-by-payment viewpoint.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-simple-interest-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.1.2.1"><a href="#ex-simple-interest-4" title="Copy heading and permalink for Solution 8.1.2.1" aria-label="Copy heading and permalink for Solution 8.1.2.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.1.2: An Example of Simple Interest"><a href="#ex-simple-interest" title="Copy heading and permalink for Example 8.1.2: An Example of Simple Interest" aria-label="Copy heading and permalink for Example 8.1.2: An Example of Simple Interest">🔗</a></div></article></details><div class="para" id="subsec-simple-interest-7">This all seems quite simple, and is. (It is called “simple interest” after all.) Yet there remains a fine point we should notice. If, as we have described, the money is not removed from the bank, we have a strange situation. At the start, the bank was paying a percentage of the money placed there. But as time goes along that amount sitting in the bank has grown. Yet the bank keeps paying the same fixed payment, based only on the original amount rather than the new larger amount that the customer could withdraw if they chose. We will leave aside the tricky question of what exactly is going on here. (Where did this money come from? Did a new stack of bills burst into existence somewhere deep in the bank’s vaults?) Let us just notice that the customer is now allowing the bank access to more money than at the start. Yet the bank is still only paying that original amount of interest? The technical term (beyond the scope of this course and text) for discussing this aspect of the behavior of the system is <dfn class="terminology">force of interest</dfn>. We would say that in the context described, there is a declining force of interest, which benefits the borrower (in this case the bank) and is not in favor of the creditor (in this case the customer).<div class="autopermalink" data-description="Paragraph"><a href="#subsec-simple-interest-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-simple-interest-8">The more common practice, then, for computing interest is the form that keeps the force of interest constant. That practice is called <dfn class="terminology">compound interest</dfn>.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-simple-interest-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 8.1.2: Simple Interest"><a href="#subsec-simple-interest" title="Copy heading and permalink for Subsection 8.1.2: Simple Interest" aria-label="Copy heading and permalink for Subsection 8.1.2: Simple Interest">🔗</a></div></section><section class="subsection" id="subsec-compound-interest"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">8.1.3</span><span class="space"> </span><span class="title">Compound Interest</span>
+</h3>
+<div class="para" id="subsec-compound-interest-2">We should use caution when discussing a situation involving two parties and in which one party has more money than it needs and the other party has less money than it needs. Still there is an idea of fairness lurking here, which is that if the amount of money the bank is holding has increased then the bank should be paying a larger amount of interest in return for control of that larger amount of money.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-compound-interest-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-compound-interest-3">You might already have an intuition about this. All that needs to be done is to change the starting point. The problem with the simple interest situation is that it is always looking back to the original amount of money. What should happen instead? The interest should be computed based on the current amount of money in the account! We just need to be updating our perspective.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-compound-interest-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="remark remark-like" id="subsec-compound-interest-4"><h4 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">8.1.3</span><span class="period">.</span>
+</h4>
+<div class="para" id="subsec-compound-interest-4-1">We might also conceptualize this as taking the money out and re-depositing it at each period, thus updating the <span class="process-math">\(P_0\)</span> in the simple interest formula each time. This is also another way to see how compound interest has a certain logic to it: why should the creditor have to show up, withdraw and then re-deposit the money to avoid getting a lower and lower monetary benefit? Rather, the process should update itself. This is what compound interest does.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-compound-interest-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Remark 8.1.3"><a href="#subsec-compound-interest-4" title="Copy heading and permalink for Remark 8.1.3" aria-label="Copy heading and permalink for Remark 8.1.3">🔗</a></div></article><div class="para logical" id="subsec-compound-interest-5">
+<div class="para">As before, there is a formula we might use. We present it in a few different forms to allow for different angles on understanding it intuitively. In this formula, <span class="process-math">\(P_0\)</span> is the initial amount deposited (or, equivalently, loaned), <span class="process-math">\(r\)</span> is the per-period interest rate (the percent increase each time period), and <span class="process-math">\(t\)</span> is the number of time periods that the money is left in the account (or, equivalently, no payments are made by the borrower).</div>
+<div class="displaymath process-math" id="eqn-compound-interest">
+\begin{equation}
+P=P_0(1+r)^t\tag{8.1.2}
+\end{equation}
+</div>
+<div class="para">If we look at this formula, remember that an exponent is just instructing us to repeatedly multiply by some factor.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-compound-interest-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-compound-interest-6">This is easily demonstrated with an example. We will keep most details the same as before, only switching to compound interest instead of simple interest.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-compound-interest-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-compound-interest" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.1.4</span><span class="period">.</span><span class="space"> </span><span class="title">An Example of Compound Interest.</span>
+</h4></summary><article class="example example-like knowl__content"><div class="para" id="ex-compound-interest-2-1">Marty places $600 into a bank which will pay them 4% compound interest every two months. How much money can Marty take out of this account if they leave it in the bank for eight months?<div class="autopermalink" data-description="Paragraph"><a href="#ex-compound-interest-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-compound-interest-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="ex-compound-interest-3-1">$701.92<div class="autopermalink" data-description="Paragraph"><a href="#ex-compound-interest-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.1.4.1"><a href="#ex-compound-interest-3" title="Copy heading and permalink for Answer 8.1.4.1" aria-label="Copy heading and permalink for Answer 8.1.4.1">🔗</a></div>
+</div></details><details id="ex-compound-interest-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-compound-interest-4-1">
+<div class="para">One way to think about this is step-by-step. The interest will be paid four times.</div>
+<ol class="decimal" id="ex-compound-interest-4-1-1">
+<li id="ex-compound-interest-4-1-1-1">
+<div class="para logical" id="ex-compound-interest-4-1-1-1-1">
+<div class="para">After two months, the new amount in the account is:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+600 + 600(0.04)=600(1+0.04)=600+24=624
+\end{equation*}
+</div>
+<div class="para">Notice that after one time period, the result is the same as for simple interest, $624. This should have been your expectation!</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-compound-interest-4-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 1"><a href="#ex-compound-interest-4-1-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="ex-compound-interest-4-1-1-2">
+<div class="para logical" id="ex-compound-interest-4-1-1-2-1">
+<div class="para">Four months into the process, the interest is paid again, but now on the <em class="emphasis">new</em> amount:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+624+624(0.04)=624(1+0.04)
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=624+24.96=648.96
+\end{equation*}
+</div>
+<div class="para">This is not a very large change, but you can see that this amount is different, slightly more, than what would be in the account under simple interest.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-compound-interest-4-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 2"><a href="#ex-compound-interest-4-1-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="ex-compound-interest-4-1-1-3">
+<div class="para logical" id="ex-compound-interest-4-1-1-3-1">
+<div class="para">We can repeat this twice more for the six-month mark:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+648.96+(648.96)(0.04)=648.96(1+0.04)
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=648.96+25.9584=674.9184
+\end{equation*}
+</div>
+<div class="para">And for the eight-month mark:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+674.9184+(674.9184)(0.04)=674.9184(1+0.04)
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+=701.915136
+\end{equation*}
+</div>
+<div class="para">Now you may notice a strange thing here: fractions of a cent. If you were the bank customer and were to look at your account information at these times, you would see an amount rounded to the nearest cent. This gives our final answer: $701.92</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-compound-interest-4-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 3"><a href="#ex-compound-interest-4-1-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-compound-interest-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.1.4.1"><a href="#ex-compound-interest-4" title="Copy heading and permalink for Solution 8.1.4.1" aria-label="Copy heading and permalink for Solution 8.1.4.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.1.4: An Example of Compound Interest"><a href="#ex-compound-interest" title="Copy heading and permalink for Example 8.1.4: An Example of Compound Interest" aria-label="Copy heading and permalink for Example 8.1.4: An Example of Compound Interest">🔗</a></div></article></details><div class="para logical" id="subsec-compound-interest-8">
+<div class="para">The intermediate steps in the solution given above are written in a variety of ways precisely to give you intuition about the formula. Notice that at each stage, the previous amount of money is being multiplied by the factor <span class="process-math">\((1+0.04)=1.04\text{.}\)</span> This is precisely the number that increases the amount by 4% each time! This, in turn, explains the exponent and why that exponent should be 4. The interest was paid four times. The amount in the account was increased by 4% four times. Thus:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+600(1+0.04)^4=600(1.04)^4=701.92
+\end{equation*}
+</div>
+<div class="para">But see how much more compact that is than to step through the process one interest-period at a time? In this example we can do it either way and it is not terribly different in effort, but what if we wanted to know how much money there would be in the account after 80 months? Or 120 months? In each of those cases it would be frustrating and boring to go step by step through the process, yet to type in the formula <span class="process-math">\(600(1.04)^{40}\)</span> or <span class="process-math">\(600(1.04)^{60}\)</span> is essentially the same amount of work as for the case of eight months.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-compound-interest-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-compound-interest-9">A relatively simple idea! But of course, nothing can be left quite so simple, especially not by bankers. This is the perfect place for a great quote from the play by Bertolt Brecht, <span class="booktitle">The Threepenny Opera</span>: “What is the robbing of a bank compared to the founding of a bank?”<div class="autopermalink" data-description="Paragraph"><a href="#subsec-compound-interest-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 8.1.3: Compound Interest"><a href="#subsec-compound-interest" title="Copy heading and permalink for Subsection 8.1.3: Compound Interest" aria-label="Copy heading and permalink for Subsection 8.1.3: Compound Interest">🔗</a></div></section><section class="subsection" id="subsec-apr-compound"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">8.1.4</span><span class="space"> </span><span class="title">APR and Compound Interest</span>
+</h3>
+<div class="para" id="subsec-apr-compound-2">What you will most often see, when interest rates are being reported for an account or loan, is an “APR”, which stands for <dfn class="terminology">annual percentage rate</dfn>. This number is tricky and often has a huge amount of fine print associated with it. Setting aside those considerations, we will focus on understanding its use in practical situations. The key to all of this is to understand that, despite the words that make up the name for this concept, <em class="emphasis">it does not tell you the annual percentage increase in the account if you left it alone for a year.</em><div class="autopermalink" data-description="Paragraph"><a href="#subsec-apr-compound-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-apr-compound-3">So, how to understand APR? The good news is that we need only make a small adjustment to the compound interest formula above. Where that introduction of compound interest focused on the percent change over each period of interest payment, the APR imagines dividing that percentage by however many times per year that the interest is being paid.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-apr-compound-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-apr-compound-4">To be explicit: if a savings account is paying 4% APR compounded monthly, then the per month interest rate is <span class="process-math">\(\frac{0.04}{12}\text{.}\)</span> Any time we are talking about an actual percent change in the amount for some time period, we call that the <dfn class="terminology">effective interest rate</dfn> for that time period. So a 4% APR compounded monthly (also sometimes described as a 4% monthly APR or a 4% APR paid monthly) means that the monthly effective interest rate is that 4% divided by 12. We think of that 4% as being divided by the number of times that interest is paid in that year. (Thus for a daily APR of 4% the effective interest rate each day would be <span class="process-math">\(\frac{0.04}{365}\text{.}\)</span>)<div class="autopermalink" data-description="Paragraph"><a href="#subsec-apr-compound-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-apr-compound-5">But this all means we have to make not one but two adjustments to the compound interest formula. One adjustment is to the percent change piece: no longer will it be just the “rate”, now it will be the APR (in decimal form) divided by the number of times per year that interest is paid. The second adjustment is to the exponent. Where in the previous version of the formula, we defined <span class="process-math">\(t\)</span> to be the number of periods for which interest was paid, that is, the number of compounding periods, we will now switch to thinking of <span class="process-math">\(t\)</span> always being measured in years. Think of this as a shift called for by our switch to the APR viewpoint. (Remember, that “A” in APR stands for “annual”.)<div class="autopermalink" data-description="Paragraph"><a href="#subsec-apr-compound-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-apr-compound-6">
+<div class="para">So the new formula for compound interest will be as follows: If the APR is <span class="process-math">\(r\)</span> compounded <span class="process-math">\(n\)</span> times per year for <span class="process-math">\(t\)</span> years, and the initial amount invested is <span class="process-math">\(P_0\text{,}\)</span> then the amount in the account after those <span class="process-math">\(t\)</span> years will be:</div>
+<div class="displaymath process-math" id="eqn-apr-compound">
+\begin{equation}
+P=P_0\left(1+\frac{r}{n}\right)^{nt}\tag{8.1.3}
+\end{equation}
+</div>
+<div class="para">As always, let us pause a moment to try to fill in the intuition about this formula. Why does it do what we claim it does? Remember that what we are trying to do is to allow the percent increase to be applied as many times as makes sense. If the interest amount is added <span class="process-math">\(n\)</span> times per year and the money is left in the account for <span class="process-math">\(t\)</span> years, then interest will be paid <span class="process-math">\(nt\)</span> times. That means that whatever percent increase, per period, we want to apply must be applied <span class="process-math">\(nt\)</span> times, and that is precisely what the exponent accomplishes. As for that percent increase: each of the <span class="process-math">\(n\)</span> times per year it is paid, that percent is the APR <span class="process-math">\(r\text{,}\)</span> in its decimal form, divided by the number of times per year the interest is paid. So the owner of the account receives <span class="process-math">\(\frac{r}{n}\)</span> interest increases <span class="process-math">\(n\)</span> times each year. So the factor to increase that original deposit of <span class="process-math">\(P_0\)</span> is the usual <span class="process-math">\(\left(1+\frac{r}{n}\right)\text{.}\)</span> The exponent on this factor repeats the interest payments for the proper number of times.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-apr-compound-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-apr-compound-1" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.1.5</span><span class="period">.</span><span class="space"> </span><span class="title">An Example of Compound Interest with APR.</span>
+</h4></summary><article class="example example-like knowl__content"><div class="para" id="ex-apr-compound-1-2-1">Gilberte would like to save some money to purchase a proper memorial stone for her lover, killed in the war. She has $500 and has found a bank that offers a savings account that pays an APR of 3% compounded monthly. If she makes this deposit and leaves the money in the bank for two years, how much money does she have?<div class="autopermalink" data-description="Paragraph"><a href="#ex-apr-compound-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-apr-compound-1-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="ex-apr-compound-1-3-1">$530.88<div class="autopermalink" data-description="Paragraph"><a href="#ex-apr-compound-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.1.5.1"><a href="#ex-apr-compound-1-3" title="Copy heading and permalink for Answer 8.1.5.1" aria-label="Copy heading and permalink for Answer 8.1.5.1">🔗</a></div>
+</div></details><details id="ex-apr-compound-1-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-apr-compound-1-4-1">
+<div class="para">In a situation like this, we can lean on the formula. The only trick is to make sure we have interpreted the details of the problem correctly and translated those details into the proper values for each variable. In this case:</div>
+<ul class="disc" id="ex-apr-compound-1-4-1-1">
+<li id="ex-apr-compound-1-4-1-1-1">
+<div class="para logical" id="ex-apr-compound-1-4-1-1-1-1">
+<div class="para">The amount deposited is not determined any differently from previous interest formulas: since Gilberte is depositing $500 we know that <span class="process-math">\(P_0=500\text{.}\)</span> So far we have:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P=500\left(1+\frac{r}{n}\right)^{nt}
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-apr-compound-1-4-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item"><a href="#ex-apr-compound-1-4-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-apr-compound-1-4-1-1-2">
+<div class="para logical" id="ex-apr-compound-1-4-1-1-2-1">
+<div class="para">The APR is 3% compounded monthly. This gives us two pieces of information. First, the rate <span class="process-math">\(r=0.03\text{.}\)</span> Equally important, the monthly compounding tells us that the interest will be paid 12 times per year, so <span class="process-math">\(n=12\text{.}\)</span> Thus we now have:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P=500\left(1+\frac{0.03}{12}\right)^{12t}
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-apr-compound-1-4-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item"><a href="#ex-apr-compound-1-4-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ex-apr-compound-1-4-1-1-3">
+<div class="para logical" id="ex-apr-compound-1-4-1-1-3-1">
+<div class="para">Finally, we are told that Gilberte plans to leave the money in the savings account for two years without any additional deposits or withdrawals. That means that the final variable, representing time in years, should be <span class="process-math">\(t=2\text{.}\)</span> Thus:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P=500\left(1+\frac{0.03}{12}\right)^{(12)(2)}=530.88
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-apr-compound-1-4-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item"><a href="#ex-apr-compound-1-4-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-apr-compound-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.1.5.1"><a href="#ex-apr-compound-1-4" title="Copy heading and permalink for Solution 8.1.5.1" aria-label="Copy heading and permalink for Solution 8.1.5.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.1.5: An Example of Compound Interest with APR"><a href="#ex-apr-compound-1" title="Copy heading and permalink for Example 8.1.5: An Example of Compound Interest with APR" aria-label="Copy heading and permalink for Example 8.1.5: An Example of Compound Interest with APR">🔗</a></div></article></details><div class="para logical" id="subsec-apr-compound-8">
+<div class="para">Before we move on, we should note one other fact about this situation. Once the APR, compounding period, and initial deposit have been set, the only variable that affects the balance in the savings account is time, <span class="process-math">\(t\text{.}\)</span> That means we could, as in <a href="ch-preliminaries.html" class="internal" title="Chapter 2: Some Preliminary Concepts">Chapter 2</a>, define the current amount in the account as a function of that one variable. That is, if, as in the example, we know that <span class="process-math">\(P_0=500, r=0.03, n=12\)</span> then we may write the function:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ch-preliminaries.html">
+\begin{equation*}
+P=500\left(1+\frac{0.03}{12}\right)^{12t}=500(1.0025)^{12t}
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ch-preliminaries.html">
+\begin{equation*}
+=500(1.0304159569135067)^t
+\end{equation*}
+</div>
+<div class="para">The only thing we should be very careful about in such a situation is that we should technically only trust this formula for values of <span class="process-math">\(t\)</span> that (in this case) correspond to <span class="process-math">\(\frac{1}{n}=\frac{1}{12}\)</span> of a year. That is: since this formula is designed to represent money in the account just after an interest payment has been added to the amount in the account, we should only use the formula for values of <span class="process-math">\(t\)</span> that correspond to those sorts of moments. An easy way to see why this might be is to think about using it for some value of <span class="process-math">\(t\)</span> that corresponds to one week after the most recent interest payment. Since this value of <span class="process-math">\(t\)</span> would be larger than it was when that interest payment was made, the amount in the account would, according to the formula, be larger too. But the amount in the account does not actually change until the next interest payment, roughly three weeks after this. So the theoretical amount suggested by the formula only matches the true amount in the account at those moments when an interest payment has just been added to the account. That is, only for those moments when <span class="process-math">\(t\)</span> is something equally divisible by <span class="process-math">\(\frac{1}{n}=\frac{1}{12}\text{.}\)</span>
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-apr-compound-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<section class="exercises" id="exercises-interest"><h4 class="heading hide-type">
+<span class="type">Exercises</span><span class="space"> </span><span class="codenumber"></span><span class="space"> </span><span class="title">Exercises</span>
+</h4>
+<div class="exercisegroup" id="exercises-interest-1">
+<h5 class="heading"><span class="title">Exercise Group.</span></h5>
+<div class="introduction" id="exercises-interest-1-1"><div class="para" id="exercises-interest-1-1-1">For the following problems, the savings account in the Alsaka Credit Union has an APR of 4%, compounded monthly.<div class="autopermalink" data-description="Paragraph"><a href="#exercises-interest-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></div>
+<div class="exercisegroup-exercises">
+<article class="exercise exercise-like" id="exercises-interest-1-2"><h6 class="heading"><span class="codenumber">1<span class="period">.</span></span></h6>
+<div class="para" id="exercises-interest-1-2-1-1">Casper just won a tennis tournament and wants to place his prize money in a savings account in the Alsaka Credit Union. He deposits $4000 into the account and then forgets about it for eight years. How much money is waiting for him when he finally remembers about the account?<div class="autopermalink" data-description="Paragraph"><a href="#exercises-interest-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions"><details id="exercises-interest-1-2-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="exercises-interest-1-2-2-1">Casper will have $5505.58 in eight years.<div class="autopermalink" data-description="Paragraph"><a href="#exercises-interest-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.1.4.1.1"><a href="#exercises-interest-1-2-2" title="Copy heading and permalink for Answer 8.1.4.1.1" aria-label="Copy heading and permalink for Answer 8.1.4.1.1">🔗</a></div>
+</div></details></div>
+<div class="autopermalink" data-description="Exercise 8.1.4.1"><a href="#exercises-interest-1-2" title="Copy heading and permalink for Exercise 8.1.4.1" aria-label="Copy heading and permalink for Exercise 8.1.4.1">🔗</a></div></article><article class="exercise exercise-like" id="exercises-interest-1-3"><h6 class="heading"><span class="codenumber">2<span class="period">.</span></span></h6>
+<div class="para" id="exercises-interest-1-3-1-1">Ana wants to save up money to take a fancy vacation, but she won’t have enough release time from her job until three years from today. She has quite a bit of spare cash at the moment and would like to deposit some of that cash into an Alsaka Credit Union savings account so that it will have grown to $5000 in four years.<div class="autopermalink" data-description="Paragraph"><a href="#exercises-interest-1-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="exercises-interest-1-3-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period">.</span></summary><div class="hint solution-like knowl__content">
+<div class="para" id="exercises-interest-1-3-2-1">If you write down the usual equation, which variables have values that have been provided to you and which one does not? If there is only one variable whose value you do not know, how might you determine the value of that variable?<div class="autopermalink" data-description="Paragraph"><a href="#exercises-interest-1-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Hint 8.1.4.2.1"><a href="#exercises-interest-1-3-2" title="Copy heading and permalink for Hint 8.1.4.2.1" aria-label="Copy heading and permalink for Hint 8.1.4.2.1">🔗</a></div>
+</div></details><details id="exercises-interest-1-3-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="exercises-interest-1-3-3-1">Ana should deposit $4435.49.<div class="autopermalink" data-description="Paragraph"><a href="#exercises-interest-1-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.1.4.2.1"><a href="#exercises-interest-1-3-3" title="Copy heading and permalink for Answer 8.1.4.2.1" aria-label="Copy heading and permalink for Answer 8.1.4.2.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Exercise 8.1.4.2"><a href="#exercises-interest-1-3" title="Copy heading and permalink for Exercise 8.1.4.2" aria-label="Copy heading and permalink for Exercise 8.1.4.2">🔗</a></div></article><article class="exercise exercise-like" id="exercises-interest-1-4"><h6 class="heading"><span class="codenumber">3<span class="period">.</span></span></h6>
+<div class="para" id="exercises-interest-1-4-1-1">A deposit of $1000 was placed into an account for Franz at Alsaka Credit Union. His father says that he can only withdraw money from the account when the amount has increased to $3000. If Franz only checks at the end of each year, how many years will he have to wait before he can withdraw some money?<div class="autopermalink" data-description="Paragraph"><a href="#exercises-interest-1-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions"><details id="exercises-interest-1-4-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period">.</span></summary><div class="hint solution-like knowl__content">
+<div class="para" id="exercises-interest-1-4-2-1">One way to approach this is to try various values for <span class="process-math">\(t\text{.}\)</span> Or you could use a spreadsheet program and build a table with these values. Or, as with the previous problem, you could fill in the values of all the variables you know and see if there is some way to use algebra to find the value of the one variable you do not know. (This requires the use of logarithms, which you may never have seen.)<div class="autopermalink" data-description="Paragraph"><a href="#exercises-interest-1-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Hint 8.1.4.3.1"><a href="#exercises-interest-1-4-2" title="Copy heading and permalink for Hint 8.1.4.3.1" aria-label="Copy heading and permalink for Hint 8.1.4.3.1">🔗</a></div>
+</div></details></div>
+<div class="autopermalink" data-description="Exercise 8.1.4.3"><a href="#exercises-interest-1-4" title="Copy heading and permalink for Exercise 8.1.4.3" aria-label="Copy heading and permalink for Exercise 8.1.4.3">🔗</a></div></article>
+</div>
+<div class="autopermalink" data-description="Exercise Group 8.1.4.1–3"><a href="#exercises-interest-1" title="Copy heading and permalink for Exercise Group 8.1.4.1–3" aria-label="Copy heading and permalink for Exercise Group 8.1.4.1–3">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Exercises 8.1.4"><a href="#exercises-interest" title="Copy heading and permalink for Exercises 8.1.4" aria-label="Copy heading and permalink for Exercises 8.1.4">🔗</a></div></section><div class="autopermalink" data-description="Subsection 8.1.4: APR and Compound Interest"><a href="#subsec-apr-compound" title="Copy heading and permalink for Subsection 8.1.4: APR and Compound Interest" aria-label="Copy heading and permalink for Subsection 8.1.4: APR and Compound Interest">🔗</a></div></section><section class="subsection" id="subsec-yield"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">8.1.5</span><span class="space"> </span><span class="title">Annual Yield</span>
+</h3>
+<div class="para" id="subsec-yield-2">Despite APR being a (supposed) attempt at a clear numerical measure to be able to compare alternative savings or credit/loan opportunities, there remains some difficulty. Since a savings account with 5% APR compounded monthly will behave differently from a savings account 5% APR compounded quarterly (four times per year) it would be nice to have a measure that distinguishes between the two of them. In fact, it can be even more tricky. For example, money grows faster in a account with an APR of 8% compounded daily than in an account with an APR of 8.05% compounded quarterly! (How would you convince yourself that this is true?)<div class="autopermalink" data-description="Paragraph"><a href="#subsec-yield-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-yield-3">One way to resolve this is, as is so often, to find a common perspective from which to view the situation. In this case, we will focus on the growth of money over the course of a year. That is, we will introduce the idea of <dfn class="terminology">annual yield</dfn>. Yield is, of course, a new word for us in this context. Among other connotations it includes a hint of agricultural meaning. We can imagine the idea of sowing a certain amount of seed in a field and then checking, upon harvest, how much more of the crop we have been able to produce. The idea is no more complex than this: if some amount of money was placed into this account for a year, by what percent will it have increased?<div class="autopermalink" data-description="Paragraph"><a href="#subsec-yield-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-yield-4">
+<div class="para">Equivalently: what annual effective interest rate would grow the money at the same (yearly) rate as the given APR? If we know the APR, <span class="process-math">\(r\text{,}\)</span> the number of times compounded per year for the APR, <span class="process-math">\(n\text{,}\)</span> then we seek some annual effective interest rate, <span class="process-math">\(i\text{,}\)</span> which grows the money at an equivalent rate over the course of one year. This immediately suggests the equation that we should set up: the left side of the equation is the amount function for APR and the right side is the accumulation function for an annual effective interest rate:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+P_0\left( 1+\frac{r}{n}\right)^{nt}=P_0(1+i)^t
+\end{equation*}
+</div>
+<div class="para">But we can make this even easier to solve. We have already said we are seeking equivalence over the course of a single year, which means we set <span class="process-math">\(t=1\text{.}\)</span> Better still, since <span class="process-math">\(P_0\)</span> is on each side of the equation, it can be divided away! (This makes sense because we are only seeking the percent change over the course of the year, and the percent change would be the same for a deposit of $1 as it would for a deposit of $1000 or $1,000,000.) Thus:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\left( 1+\frac{r}{n}\right)^n=1+i
+\end{equation*}
+</div>
+<div class="para">And since we seek <span class="process-math">\(i\)</span> and have been provided with <span class="process-math">\(r\)</span> and <span class="process-math">\(n\text{,}\)</span> we thus have a formula for <span class="process-math">\(i\)</span> simply by subtracting 1 from each side of the equation:</div>
+<div class="displaymath process-math" id="eqn-yield-from-apr">
+\begin{equation}
+i=\left( 1+\frac{r}{n}\right)^n-1\tag{8.1.4}
+\end{equation}
+</div>
+<div class="para">As is often the case, we might also sometimes want to know what APR would realize some given yield. We can also answer this quickly, though it requires finding an <span class="process-math">\(n\)</span>th root.</div>
+<div class="displaymath process-math" id="eqn-apr-from-yield">
+\begin{equation}
+r=n\left((1+i)^{\frac{1}{n}}-1\right)\tag{8.1.5}
+\end{equation}
+</div>
+<div class="para">Consider the following examples to see more about the use of each.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-yield-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-yield-from-apr" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.1.6</span><span class="period">.</span><span class="space"> </span><span class="title">Finding the Annual Yield from APR.</span>
+</h4></summary><article class="example example-like knowl__content"><div class="para" id="ex-yield-from-apr-2-1">Alyosha has been instructed by his monastery to invest some of the order’s funds into a savings account which has an annual yield of at least 5.25%. The nearby Leningrad Credit Union offers a savings account with a 5.2% APR compounded daily (that is, 365 times per year). Can Alyosha invest the monastery’s funds there?<div class="autopermalink" data-description="Paragraph"><a href="#ex-yield-from-apr-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-yield-from-apr-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="ex-yield-from-apr-3-1">Yes. The annual yield is approximately 5.337%.<div class="autopermalink" data-description="Paragraph"><a href="#ex-yield-from-apr-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.1.6.1"><a href="#ex-yield-from-apr-3" title="Copy heading and permalink for Answer 8.1.6.1" aria-label="Copy heading and permalink for Answer 8.1.6.1">🔗</a></div>
+</div></details><details id="ex-yield-from-apr-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para" id="ex-yield-from-apr-4-1">Use <a href="sec-interest.html#eqn-yield-from-apr" class="xref" data-knowl="./knowl/xref/eqn-yield-from-apr.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.1.4">(8.1.4)</a> and set <span class="process-math">\(r=0.052\)</span> and <span class="process-math">\(n=365\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#ex-yield-from-apr-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.1.6.1"><a href="#ex-yield-from-apr-4" title="Copy heading and permalink for Solution 8.1.6.1" aria-label="Copy heading and permalink for Solution 8.1.6.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.1.6: Finding the Annual Yield from APR"><a href="#ex-yield-from-apr" title="Copy heading and permalink for Example 8.1.6: Finding the Annual Yield from APR" aria-label="Copy heading and permalink for Example 8.1.6: Finding the Annual Yield from APR">🔗</a></div></article></details><details id="apr-from-yield" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.1.7</span><span class="period">.</span><span class="space"> </span><span class="title">Finding the APR that will generate some Annual Yield.</span>
+</h4></summary><article class="example example-like knowl__content"><div class="para" id="apr-from-yield-2-1">Ivan believes in the existence of a savings account that will pay interest, compounded monthly, at an APR that will generate an annual yield of 8%. He learns of a credit union in Moscow that has a monthly APR. What percent monthly APR would justify Ivan’s belief?<div class="autopermalink" data-description="Paragraph"><a href="#apr-from-yield-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="apr-from-yield-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="apr-from-yield-3-1">An APR of approximately 7.72%, compounded monthly, will have an annual yield of 8%.<div class="autopermalink" data-description="Paragraph"><a href="#apr-from-yield-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.1.7.1"><a href="#apr-from-yield-3" title="Copy heading and permalink for Answer 8.1.7.1" aria-label="Copy heading and permalink for Answer 8.1.7.1">🔗</a></div>
+</div></details><details id="apr-from-yield-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para" id="apr-from-yield-4-1">Use <a href="sec-interest.html#eqn-yield-from-apr" class="xref" data-knowl="./knowl/xref/eqn-yield-from-apr.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.1.4">(8.1.4)</a> and set <span class="process-math">\(i=0.08\)</span> and <span class="process-math">\(n=12\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#apr-from-yield-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.1.7.1"><a href="#apr-from-yield-4" title="Copy heading and permalink for Solution 8.1.7.1" aria-label="Copy heading and permalink for Solution 8.1.7.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.1.7: Finding the APR that will generate some Annual Yield"><a href="#apr-from-yield" title="Copy heading and permalink for Example 8.1.7: Finding the APR that will generate some Annual Yield" aria-label="Copy heading and permalink for Example 8.1.7: Finding the APR that will generate some Annual Yield">🔗</a></div></article></details><div class="autopermalink" data-description="Subsection 8.1.5: Annual Yield"><a href="#subsec-yield" title="Copy heading and permalink for Subsection 8.1.5: Annual Yield" aria-label="Copy heading and permalink for Subsection 8.1.5: Annual Yield">🔗</a></div></section><div class="autopermalink" data-description="Section 8.1: Interest and Time"><a href="#sec-interest" title="Copy heading and permalink for Section 8.1: Interest and Time" aria-label="Copy heading and permalink for Section 8.1: Interest and Time">🔗</a></div></section></div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="ch-financial-math.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-loans.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" src="https://runestone.academy/runestone/static/images/RAIcon_cropped.png" alt="Runstone Academy logo"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" src="https://www.mathjax.org/badge/badge-square-2.png" alt="MathJax logo"></a>
+</div>
+</body>
+</html>

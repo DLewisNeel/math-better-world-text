@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>The Time Value of Money</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<script>
+var runestoneMathReady = new Promise((resolve) => window.rsMathReady = resolve);
+window.MathJax = {
+  "tex": {
+    "inlineMath": [
+      [
+        "\\(",
+        "\\)"
+      ]
+    ],
+    "tags": "none",
+    "tagSide": "right",
+    "tagIndent": ".8em",
+    "packages": {
+      "[+]": [
+        "base",
+        "extpfeil",
+        "ams",
+        "amscd",
+        "color",
+        "newcommand",
+        "knowl"
+      ]
+    }
+  },
+  "options": {
+    "ignoreHtmlClass": "tex2jax_ignore|ignore-math",
+    "processHtmlClass": "process-math"
+  },
+  "chtml": {
+    "scale": 0.98,
+    "mtextInheritFont": true
+  },
+  "loader": {
+    "load": [
+      "input/asciimath",
+      "[tex]/extpfeil",
+      "[tex]/amscd",
+      "[tex]/color",
+      "[tex]/newcommand",
+      "[pretext]/mathjaxknowl3.js"
+    ],
+    "paths": {
+      "pretext": "_static/pretext/js/lib"
+    }
+  },
+  "startup": {
+    pageReady() {
+      return MathJax.startup.defaultPageReady().then(function () {
+      console.log("in ready function");
+      rsMathReady();
+      }
+    )}
+  }
+};
+</script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta property="book:title" content="Mathematics against the Murder of the World">
+<meta property="book:author" content="David Neel">
+<script src="_static/pretext/js/lib/jquery.min.js"></script><script src="_static/pretext/js/lib/jquery.sticky.js"></script><script src="_static/pretext/js/lib/jquery.espy.min.js"></script><script src="_static/pretext/js/pretext.js"></script><script src="_static/pretext/js/pretext_add_on.js?x=1"></script><script src="_static/pretext/js/user_preferences.js"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '7.12.2';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.d2d4c56cb9826035.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.a4a209ed3a55c515.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.b12a7b3f0773ebcd.css">
+<script src="_static/pretext/js/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/pretext_search.js"></script><script src="_static/pretext/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body id="mathbetterworld" class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead"><div class="ptx-banner"><div class="title-container">
+<h1 class="heading"><a href="radical-math-for-change.html"><span class="title">Mathematics against the Murder of the World</span> <span class="subtitle">Quantitative Reasoning and the Hidden</span></a></h1>
+<p class="byline">David Neel</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="searchbox">
+<div class="searchwidget"><button id="searchbutton" class="searchbutton button" type="button" title="Search book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<div id="searchresultsplaceholder" class="searchresultsplaceholder" style="display: none">
+<div class="search-results-controls">
+<input aria-label="Search term" id="ptxsearch" class="ptxsearch" type="text" name="terms" placeholder="Search term"><button title="Close search" id="closesearchresults" class="closesearchresults"><span class="material-symbols-outlined">close</span></button>
+</div>
+<h2 class="search-results-heading">Search Results: </h2>
+<div id="searchempty" class="searchempty"><span>No results.</span></div>
+<ol id="searchresults" class="searchresults"></ol>
+</div>
+</div>
+<span class="nav-other-controls"><button id="light-dark-button" class="light-dark-button button" title="Dark Mode"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span class="name">Dark Mode</span></button></span><span class="treebuttons"><a class="previous-button button" href="sec-loans.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-financial-math.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-amortized-loans.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" class="ptx-sidebar"><nav id="ptx-toc" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-intro.html" class="internal"><span class="codenumber">1</span> <span class="title">Introduction: What is this for?</span></a></div></li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-preliminaries.html" class="internal"><span class="codenumber">2</span> <span class="title">Some Preliminary Concepts</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-percent-proportion.html" class="internal"><span class="codenumber">3</span> <span class="title">Percentages and Proportionality</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-proportion.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Proportion</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-proportion.html#exercises-proportions" class="internal"><span class="codenumber">3.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-percent.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Percent</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-percent.html#subsec-general-fact" class="internal"><span class="codenumber">3.2.1</span> <span class="title">A Useful General Fact about Percents and Proportions</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-percent.html#exercises-percent" class="internal"><span class="codenumber">3.2.2</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-democracy-representation.html" class="internal"><span class="codenumber">4</span> <span class="title">Democracy and Proportional Representation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-hamilton-jefferson.html" class="internal"><span class="codenumber">4.1</span> <span class="title">The Hamilton and Jefferson Methods of Apportionment</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-hamilton-jefferson.html#subsec-hamilton" class="internal"><span class="codenumber">4.1.1</span> <span class="title">The Hamilton Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-hamilton-jefferson.html#subsec-jefferson" class="internal"><span class="codenumber">4.1.2</span> <span class="title">The Jefferson Method</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-hamilton-jefferson.html#exercises-hamilton-jefferson" class="internal"><span class="codenumber">4.1.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-representation-paradoxes.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Paradoxes</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-representation-paradoxes.html#subsec-alabama-paradox" class="internal"><span class="codenumber">4.2.1</span> <span class="title">The Alabama Paradox</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-representation-paradoxes.html#subsec-population-paradox" class="internal"><span class="codenumber">4.2.2</span> <span class="title">The Population Paradox</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-representation-paradoxes.html#subsec-new-state-paradox" class="internal"><span class="codenumber">4.2.3</span> <span class="title">The New State Paradox</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-webster-huntington.html" class="internal"><span class="codenumber">4.3</span> <span class="title">The Webster and Huntington-Hill Methods of Apportionment</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-webster-huntington.html#subsec-webster" class="internal"><span class="codenumber">4.3.1</span> <span class="title">The Webster Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-webster-huntington.html#subsec-huntington-hill" class="internal"><span class="codenumber">4.3.2</span> <span class="title">The Huntington-Hill Method</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-webster-huntington.html#exercises-webster-huntington" class="internal"><span class="codenumber">4.3.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-weighted-voting.html" class="internal"><span class="codenumber">5</span> <span class="title">Power in Weighted Voting Systems</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="formalizing-weighted.html" class="internal"><span class="codenumber">5.1</span> <span class="title">A Motivating Example and Formalizing Weighted Voting</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-no-power.html" class="internal"><span class="codenumber">5.2</span> <span class="title">The Power of No</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-yes-power.html" class="internal"><span class="codenumber">5.3</span> <span class="title">The Power of Yes</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-voting-methods.html" class="internal"><span class="codenumber">6</span> <span class="title">Avoiding Democratic Distortion: Voting Methods</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-voting-notation.html" class="internal"><span class="codenumber">6.1</span> <span class="title">The Will of the Voters</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-bad-voting.html" class="internal"><span class="codenumber">6.2</span> <span class="title">What Can Go Wrong?</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-fairness-criteria.html" class="internal"><span class="codenumber">6.3</span> <span class="title">Four Ideas of Fairness</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-fairness-criteria.html#subsec-static-fairness" class="internal"><span class="codenumber">6.3.1</span> <span class="title">Static Fairness Criteria</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-fairness-criteria.html#subsec-dynamic-fairness" class="internal"><span class="codenumber">6.3.2</span> <span class="title">Dynamic Fairness Criteria</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-voting-methods.html" class="internal"><span class="codenumber">6.4</span> <span class="title">Four Voting Methods</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-voting-methods.html#subsec-plurality" class="internal"><span class="codenumber">6.4.1</span> <span class="title">The Plurality Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-voting-methods.html#subsec-instant-runoff" class="internal"><span class="codenumber">6.4.2</span> <span class="title">Instant Runoff Voting Method</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-methods-and-fairness.html" class="internal"><span class="codenumber">6.5</span> <span class="title">The Satisfaction of Fairness Criteria by Voting Methods</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-gerrymandering.html" class="internal"><span class="codenumber">7</span> <span class="title">Distortion of Representation: Gerrymandering</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-gerry-motivation.html" class="internal"><span class="codenumber">7.1</span> <span class="title">What Would Distortion Look like?</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-gerry-wasted.html" class="internal"><span class="codenumber">7.2</span> <span class="title">One View on Distortion: Wasted Votes</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-gerry-howto.html" class="internal"><span class="codenumber">7.3</span> <span class="title">Distorting on Purpose: How to Gerrymander</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gerry-howto.html#subsec-gerrypacking" class="internal"><span class="codenumber">7.3.1</span> <span class="title">How to Pack</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gerry-howto.html#subsec-gerrycracking" class="internal"><span class="codenumber">7.3.2</span> <span class="title">How to Crack</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-gerry-analysis.html" class="internal"><span class="codenumber">7.4</span> <span class="title">Another View on Distortion: Naturality</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch-financial-math.html" class="internal"><span class="codenumber">8</span> <span class="title">Financial Mathematics</span></a></div>
+<ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-interest.html" class="internal"><span class="codenumber">8.1</span> <span class="title">Interest and Time</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-interest.html#subsec-first-interest-example" class="internal"><span class="codenumber">8.1.1</span> <span class="title">A First Example</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-interest.html#subsec-simple-interest" class="internal"><span class="codenumber">8.1.2</span> <span class="title">Simple Interest</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-interest.html#subsec-compound-interest" class="internal"><span class="codenumber">8.1.3</span> <span class="title">Compound Interest</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-interest.html#subsec-apr-compound" class="internal"><span class="codenumber">8.1.4</span> <span class="title">APR and Compound Interest</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-interest.html#exercises-interest" class="internal"><span class="codenumber">8.1.4</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-interest.html#subsec-yield" class="internal"><span class="codenumber">8.1.5</span> <span class="title">Annual Yield</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-loans.html" class="internal"><span class="codenumber">8.2</span> <span class="title">Understanding Loans</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-loans.html#subsec-single-payment" class="internal"><span class="codenumber">8.2.1</span> <span class="title">Single Payment Loans</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-loans.html#subsec-interest-payment" class="internal"><span class="codenumber">8.2.2</span> <span class="title">Making Interest Payments Along the Way</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec-time-value.html" class="internal"><span class="codenumber">8.3</span> <span class="title">The Time Value of Money</span></a></div>
+<ul class="structural toc-item-list active"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-time-value.html#exercises-time-value-money" class="internal"><span class="codenumber">8.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-amortized-loans.html" class="internal"><span class="codenumber">8.4</span> <span class="title">Amortized Loans</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-amortized-loans.html#subsec-level-payment-loans" class="internal"><span class="codenumber">8.4.1</span> <span class="title">Level Payment Loans</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-amortized-loans.html#exercises-level-payment-loans" class="internal"><span class="codenumber">8.4.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-amortized-loans.html#subsec-loan-balance" class="internal"><span class="codenumber">8.4.2</span> <span class="title">Outstanding Loan Balance During the Loan Term</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-amortized-loans.html#subsec-loan-refinance" class="internal"><span class="codenumber">8.4.3</span> <span class="title">How and Why to Refinance a Loan</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-sets-logic-intersection.html" class="internal"><span class="codenumber">9</span> <span class="title">The Intersction of Logic and Sets</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-historical-introduction.html" class="internal"><span class="codenumber">9.1</span> <span class="title">Intersectionality in Context</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-probability.html" class="internal"><span class="codenumber">10</span> <span class="title">How Likely is Some Occurrence?</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-gambling-history.html" class="internal"><span class="codenumber">10.1</span> <span class="title">Fermat and Pascal: Fleeing the Cops</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-equally-likely.html" class="internal"><span class="codenumber">10.2</span> <span class="title">Equally Likely Outcomes</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-counting-techniques.html" class="internal"><span class="codenumber">10.3</span> <span class="title">Counting Techniques</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-conditional.html" class="internal"><span class="codenumber">10.4</span> <span class="title">Multi-Stage Processes and Probability</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-marx-models.html" class="internal"><span class="codenumber">11</span> <span class="title">Marx and his Mathematical Models</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-statistics.html" class="internal"><span class="codenumber">12</span> <span class="title">Statistics: Summarizing and Hypothesizing</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-section"><div class="toc-title-box"><a href="ch-statistics-2.html" class="internal"><span class="codenumber">12.1</span> <span class="title">A Dizzyingly Complex World</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-expected-value.html" class="internal"><span class="codenumber">13</span> <span class="title">Average Outcomes of Uncertain Processes</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-expected-value.html" class="internal"><span class="codenumber">13.1</span> <span class="title">Expected Value</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-expected-applications.html" class="internal"><span class="codenumber">13.2</span> <span class="title">Applications of Expected Value</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-expected-applications.html#subsec-fair-games" class="internal"><span class="codenumber">13.2.1</span> <span class="title">When is a Game of Chance Fair?</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-expected-applications.html#subsec-pooled-risk" class="internal"><span class="codenumber">13.2.2</span> <span class="title">How to Plan for Pooled Risk</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="app-counting.html" class="internal"><span class="codenumber">A</span> <span class="title">Counting Techniques</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="app-set-theory.html" class="internal"><span class="codenumber">B</span> <span class="title">The Idea of a Set</span></a></div></li>
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="backmatter-4.html" class="internal"><span class="title">Colophon</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="section" id="sec-time-value"><h2 class="heading hide-type">
+<span class="type">Section</span><span class="space"> </span><span class="codenumber">8.3</span><span class="space"> </span><span class="title">The Time Value of Money</span>
+</h2>
+<div class="para" id="sec-time-value-2">Before we leave the topic of money and interest and the systems within which we are enmeshed, let us gather the ideas into a sort of coherent approach. The fact that the entire structure is formed by human habit and choice need not prevent us from thinking through how its logic can be extended into more ornate systems of payments. If we can understand this, we can understand a whole variety of financial tools.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-time-value-3">To keep things simple, throughout this section we will carry out our analysis in somewhat generic terms, where interest <span class="process-math">\(i\)</span> is compounded per time period. The most common such periods would be year or month. Most of our examples will be presented in terms of years.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-time-value-4">The fundamental question that drives the entire logic of the following tools is this: How valuable is it, right now, to have the right to receive some fixed amount of money at a fixed moment in the future? A more specific version of this question: how much should you pay, now, to receive $100 in one year?<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-time-value-5">The answer depends on an interest rate! We seek a system, as we have discussed previously, that has a certain internal logic to it. This is not just some idealistic wish: in a financial system that fails to fit together with this sort of logic, there will be available certain no-risk arrangements of payments with positive value, and this is viewed as a sort of inefficiency in the system. Such a no-risk way to make money is called an <dfn class="terminology">arbitrage opportunity</dfn> and they tend not to last long in the real financial/economic system. (There are whole arrays of computers whose sole mission in life is to spot such opportunities and automatically invest in them as swiftly and effectively as possible before they dissappear.) When we assume a certain interest rate, we can then discuss the <dfn class="terminology">present value</dfn> of some future cash flow or set of cash flows. We call this assumed interest rate the <dfn class="terminology">risk-free rate</dfn>. (Our analysis in this text will only ever assume a single such rate. There is a whole fascinating world to explore once one allows for the more realistic situation of different rates available over different amounts of time. But this is well beyond our set of concerns in this text.)<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-time-value-6">
+<div class="para">So: if we assume that the risk-free interest rate is an annual effective interest rate of 5%, how much should we pay right now to receive $100 in a year? The answer should look very familiar! This is the same old question from earlier in this text, only slightly disguised. We are asking how much should be invested, right now, so that it will grow to $100 at the end of the year. So using <a href="sec-interest.html#eqn-apr-compound" class="xref" data-knowl="./knowl/xref/eqn-apr-compound.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.1.3">(8.1.3)</a>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-apr-compound.html">
+\begin{equation*}
+P=P_0\left(1+\frac{r}{n}\right)^{nt}
+\end{equation*}
+</div>
+<div class="para">with <span class="process-math">\(r=0.05, n=1, t=1\)</span> and <span class="process-math">\(P=100\)</span> we find:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-apr-compound.html">
+\begin{equation*}
+100=P_0\left(1+\frac{0.05}{1}\right)^{(1)(1)}
+\end{equation*}
+</div>
+<div class="para">This simplifies to:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-apr-compound.html">
+\begin{equation*}
+100=P_0(1.05)
+\end{equation*}
+</div>
+<div class="para">So we conclude that we should invest:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-apr-compound.html">
+\begin{equation*}
+P_0=\dfrac{100}{1.05}=95.238095
+\end{equation*}
+</div>
+<div class="para">which rounds to $95.24. But let us restate the key idea here: <em class="emphasis">The present value of a future cash payment is the amount that, if invested now at the risk-free rate, would grow under compound interest to equal that future cash payment at that future time.</em> So in this case the present value of $100 is $95.24, when we assume a risk-free interest rate of 5% annual effective.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-time-value-7">
+<div class="para">To be clear: this rationale applies for all time intervals. So we can say that the value of a $100 payment in five years under 5% annual effective interest is:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+PV=\dfrac{100}{(1+0.05)^5}=78.3526
+\end{equation*}
+</div>
+<div class="para">Thus, the present value of $100 received in five years is $78.35 when we assume a risk-free interest rate of 5% annual effective.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-time-value-8">There is one more very helpful fact about present values: because we are generating them from a coherent set of assumptions, grounded in mathematics, we can combine them easily as well using arithmetic.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-time-value-9" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.3.1</span><span class="period">.</span>
+</h3></summary><article class="example example-like knowl__content"><div class="para" id="sec-time-value-9-1-1">Assuming 5% annual compound interest, what is the present value of the right to be paid $100 in one year and another $100 in five years?<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-9-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="sec-time-value-9-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="sec-time-value-9-2-1">The present value is $173.59.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.3.1.1"><a href="#sec-time-value-9-2" title="Copy heading and permalink for Answer 8.3.1.1" aria-label="Copy heading and permalink for Answer 8.3.1.1">🔗</a></div>
+</div></details><details id="sec-time-value-9-3" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para logical" id="sec-time-value-9-3-1">
+<div class="displaymath process-math">
+\begin{equation*}
+PV=\dfrac{100}{1+0.05}+\dfrac{100}{(1+0.05)^5}=173.59
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-9-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.3.1.1"><a href="#sec-time-value-9-3" title="Copy heading and permalink for Solution 8.3.1.1" aria-label="Copy heading and permalink for Solution 8.3.1.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.3.1"><a href="#sec-time-value-9" title="Copy heading and permalink for Example 8.3.1" aria-label="Copy heading and permalink for Example 8.3.1">🔗</a></div></article></details><div class="para" id="sec-time-value-10">The true power of this perspective on understanding the value of cash flows is this: we need not be limited by only the present value. In fact, by thinking of this logic carefully, we can shift our perspective, as needed, to find the value of series of cash flows at <em class="emphasis">any</em> point in time. It is true that, for the topics treated here, we can resolve most of our questions in the present, using present value, which is the value of the cash flows at time <span class="process-math">\(t=0\text{.}\)</span> But if judging the value of a cash flow at a different point in time is nothing more than multiplying or dividing by the appropriate version of <span class="process-math">\((1+i)^n\)</span> then we have some true flexibility.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="principle theorem-like" id="principle-time-value-of-money"><h3 class="heading">
+<span class="type">Principle</span><span class="space"> </span><span class="codenumber">8.3.2</span><span class="period">.</span>
+</h3>
+<div class="para logical" id="principle-time-value-of-money-1-1">
+<div class="para">The value of a cash flow of <span class="process-math">\(C\)</span> dollars arriving at time <span class="process-math">\(t=T_1\text{,}\)</span> where <span class="process-math">\(t\)</span> is measured in the natural unit of the interest period used for the risk-free effective interest rate <span class="process-math">\(i\text{,}\)</span> can be determined for any other time <span class="process-math">\(t=T_0\text{.}\)</span> The value at <span class="process-math">\(T_0\text{,}\)</span> <span class="process-math">\(V_{T_0}\text{,}\)</span> is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+V_{T_0}=C(1+i)^{T_1-T_0}
+\end{equation*}
+</div>
+<div class="para">Note that this formula works if <span class="process-math">\(T_1\)</span> is before <span class="process-math">\(T_0\text{,}\)</span> or if <span class="process-math">\(T_1\)</span> is after <span class="process-math">\(T_0\text{,}\)</span> and even if <span class="process-math">\(T_1=T_0\text{.}\)</span>
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#principle-time-value-of-money-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Principle 8.3.2"><a href="#principle-time-value-of-money" title="Copy heading and permalink for Principle 8.3.2" aria-label="Copy heading and permalink for Principle 8.3.2">🔗</a></div></article><div class="para logical" id="sec-time-value-12">
+<div class="para">More informally, this means that, once we have agreed upon a risk-free per-period interest rate <span class="process-math">\(i\)</span> to use in our analysis, we can view the value of money, moving through time, by multiplying or dividing by factors of <span class="process-math">\((1+i)\text{.}\)</span>
+</div>
+<dl class="description-list">
+<dt id="sec-time-value-12-3-1">Value of a Cash Flow <span class="process-math">\(n\)</span> Units of Time Later<div class="autopermalink" data-description="Item: Value of a Cash Flow n Units of Time Later"><a href="#sec-time-value-12-3-1" title="Copy heading and permalink for Item: Value of a Cash Flow n Units of Time Later" aria-label="Copy heading and permalink for Item: Value of a Cash Flow n Units of Time Later">🔗</a></div>
+</dt>
+<dd><div class="para" id="sec-time-value-12-3-1-2">A cash flow <span class="process-math">\(C\)</span> has value <span class="process-math">\(C(1+i)^n\)</span> when moved <span class="process-math">\(n\)</span> time periods into the future. Multiplication by factors of <span class="process-math">\((1+i)\)</span> moves the value forward in time.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-12-3-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></dd>
+<dt id="sec-time-value-12-3-2">Value of a Cash Flow <span class="process-math">\(n\)</span> Units of Time Earlier<div class="autopermalink" data-description="Item: Value of a Cash Flow n Units of Time Earlier"><a href="#sec-time-value-12-3-2" title="Copy heading and permalink for Item: Value of a Cash Flow n Units of Time Earlier" aria-label="Copy heading and permalink for Item: Value of a Cash Flow n Units of Time Earlier">🔗</a></div>
+</dt>
+<dd><div class="para" id="sec-time-value-12-3-2-2">A cash flow <span class="process-math">\(C\)</span> has value <span class="process-math">\(\dfrac{C}{(1+i)^n}\)</span> moved <span class="process-math">\(n\)</span> time periods into the past. Division by factors of <span class="process-math">\((1+i)\)</span> moves the value backward in time.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-12-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></dd>
+</dl>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-time-value-13">Let’s solidify this idea with an example:<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-time-value-14" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.3.3</span><span class="period">.</span><span class="space"> </span><span class="title">Values at Various Times.</span>
+</h3></summary><article class="example example-like knowl__content"><div class="para logical" id="sec-time-value-14-2-1">
+<div class="para">For the following questions, use an annual risk-free effective interest rate of <span class="process-math">\(i=0.04\text{.}\)</span>
+</div>
+<ol class="decimal" id="sec-time-value-14-2-1-2">
+<li id="sec-time-value-14-2-1-2-1">
+<div class="para" id="sec-time-value-14-2-1-2-1-1">What is the value two years from now of a payment of $100 five years from now?<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-2-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 1"><a href="#sec-time-value-14-2-1-2-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="sec-time-value-14-2-1-2-2">
+<div class="para" id="sec-time-value-14-2-1-2-2-1">What is the value in ten years of a payment of $100 in three years?<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-2-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 2"><a href="#sec-time-value-14-2-1-2-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="sec-time-value-14-2-1-2-3">
+<div class="para" id="sec-time-value-14-2-1-2-3-1">What is the value in five years of a payment of $100 in three years and a payment of $100 in ten years?<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-2-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 3"><a href="#sec-time-value-14-2-1-2-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="sec-time-value-14-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para logical" id="sec-time-value-14-3-1">
+<ol class="decimal" id="sec-time-value-14-3-1-1">
+<li id="sec-time-value-14-3-1-1-1">
+<div class="para" id="sec-time-value-14-3-1-1-1-1">$88.90<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-3-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 1"><a href="#sec-time-value-14-3-1-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="sec-time-value-14-3-1-1-2">
+<div class="para" id="sec-time-value-14-3-1-1-2-1">$131.59<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-3-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 2"><a href="#sec-time-value-14-3-1-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="sec-time-value-14-3-1-1-3">
+<div class="para" id="sec-time-value-14-3-1-1-3-1">$190.35<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-3-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 3"><a href="#sec-time-value-14-3-1-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.3.3.1"><a href="#sec-time-value-14-3" title="Copy heading and permalink for Answer 8.3.3.1" aria-label="Copy heading and permalink for Answer 8.3.3.1">🔗</a></div>
+</div></details><details id="sec-time-value-14-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para logical" id="sec-time-value-14-4-1">
+<ol class="decimal" id="sec-time-value-14-4-1-1">
+<li id="sec-time-value-14-4-1-1-1">
+<div class="para logical" id="sec-time-value-14-4-1-1-1-1">
+<div class="para">There are multiple ways for us to understand this. Perhaps the most useful for building intuition is this: we can think about finding the present value (that is, the <span class="process-math">\(t=0\)</span> value) of the payment, and then take that present value and move it forward to the target time. In other words we can think of selling the payment at <span class="process-math">\(t=5\)</span> right now, then taking that cash in the present and investing it at the risk-free rate for two years until <span class="process-math">\(t=2\text{.}\)</span> The present value of the payment is:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/principle-time-value-of-money.html">
+\begin{equation*}
+PV=\dfrac{100}{(1+0.04)^5}=82.19
+\end{equation*}
+</div>
+<div class="para">When this is then allowed to grow for two years at 4% annual compound interest it grows to:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/principle-time-value-of-money.html">
+\begin{equation*}
+\left(\dfrac{100}{(1+0.04)^5}\right)(1+0.04)^2=\dfrac{100}{(1+0.04)^3}=88.90
+\end{equation*}
+</div>
+<div class="para">We can also see that we get the same result by thinking of the process as moving through time. The $100 at five years, <span class="process-math">\(t=5\)</span> must travel backwards by three years to time <span class="process-math">\(t=2\text{.}\)</span> To travel backwards, we divide by a power of <span class="process-math">\((1+0.04)\)</span> and the appropriate power is given by how many time periods we are traveling in the backwards direction. In this case, that is three years. Thus:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/principle-time-value-of-money.html">
+\begin{equation*}
+V_2=\dfrac{100}{(1+0.04)^3}=88.90
+\end{equation*}
+</div>
+<div class="para">A final way to find this numerical value is simply to insert the appropriate values into the equation in <a href="sec-time-value.html#principle-time-value-of-money" class="xref" data-knowl="./knowl/xref/principle-time-value-of-money.html" data-reveal-label="Reveal" data-close-label="Close" title="Principle 8.3.2">Principle 8.3.2</a>.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-4-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 1"><a href="#sec-time-value-14-4-1-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="sec-time-value-14-4-1-1-2">
+<div class="para" id="sec-time-value-14-4-1-1-2-1">This is perhaps a little more straightforward. Indeed, this is a question we could have answered much earlier in this chapter, simply by recognizing that this is $100 sitting in an account paying 4% compound interest for seven interest periods. We somewhat naturally place ourselves at that moment in time when the deposit is made. It is worth emphasizing, though, that this is what we are doing. We need to feel more comfortable moving ourselves to different temporal perspectives, specifically by telling ourselves, we want to view this from <span class="process-math">\(t=3\)</span> or from <span class="process-math">\(t=10\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-4-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-time-value-14-4-1-1-2-2">
+<div class="para">So one solution is just to write:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+V_3=100(1+0.04)^7=131.59
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-4-1-1-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-time-value-14-4-1-1-2-3">It is worth continuing to build our intuition, though. One other perspective that leads us to the same answer: first, find the present value of $100 by moving it back to the present, which is back three years, by dividing by <span class="process-math">\((1+i)^3\text{,}\)</span> then moving that present value forward by ten years by multiplying by <span class="process-math">\((1+i)^10\text{.}\)</span> This results in the same numerical value.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-4-1-1-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-time-value-14-4-1-1-2-4">The final perspective, of course, is simply to insert the appropriate values of <span class="process-math">\(T_0, T_1, i\text{,}\)</span> and <span class="process-math">\(C\)</span> into <a href="sec-time-value.html#principle-time-value-of-money" class="xref" data-knowl="./knowl/xref/principle-time-value-of-money.html" data-reveal-label="Reveal" data-close-label="Close" title="Principle 8.3.2">Principle 8.3.2</a>.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-4-1-1-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 2"><a href="#sec-time-value-14-4-1-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="sec-time-value-14-4-1-1-3">
+<div class="para" id="sec-time-value-14-4-1-1-3-1">The important principle here is that, as with present value, we can take the individual <span class="process-math">\(t=5\)</span> point of view on each of these payments and simply add them together at that moment in time.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-4-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-time-value-14-4-1-1-3-2">So the <span class="process-math">\(t=5\)</span> value of the payment in three years is <span class="process-math">\(100(1+0.04)^2=108.16\)</span> while the <span class="process-math">\(t=5\)</span> value of the payment in ten years is <span class="process-math">\(\frac{100}{(1+0.04)^5}=82.19\)</span> and when we add those we get $190.35.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-4-1-1-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-time-value-14-4-1-1-3-3">
+<div class="para">Finally, another perspective would be to bring everything back to present value, like so:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+PV=\frac{100}{(1+0.04)^3}+\frac{100}{(1+0.04)^{10}}
+\end{equation*}
+</div>
+<div class="para">Then we project that present value forward by five years by multiplying by <span class="process-math">\((1+0.04)^5\)</span> which gives us:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+V_5=(1+0.04)^5\left(\frac{100}{(1+0.04)^3}+\frac{100}{(1+0.04)^{10}}\right)
+\end{equation*}
+</div>
+<div class="para">which then simplifies to:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+V_5=100(1+0.04)^2+\frac{100}{(1+0.04)^5}
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-4-1-1-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Item 3"><a href="#sec-time-value-14-4-1-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-14-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.3.3.1"><a href="#sec-time-value-14-4" title="Copy heading and permalink for Solution 8.3.3.1" aria-label="Copy heading and permalink for Solution 8.3.3.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.3.3: Values at Various Times"><a href="#sec-time-value-14" title="Copy heading and permalink for Example 8.3.3: Values at Various Times" aria-label="Copy heading and permalink for Example 8.3.3: Values at Various Times">🔗</a></div></article></details><div class="para" id="sec-time-value-15">Finally, because so many of our later applications involve a large number of equal cash payments repeated at regular intervals, we will benefit from understanding one more formula. We wish to be able to easily compute the present value of <span class="process-math">\(n\)</span> future payments of <span class="process-math">\(Q\)</span> dollars. The payments are made at times <span class="process-math">\(t=1, 2, \dots, n\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-15" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-time-value-16">As so often, we will start with a simple example.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-pv-annuity" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.3.4</span><span class="period">.</span><span class="space"> </span><span class="title">Present Value of <span class="process-math">\(4\)</span> Future Payments.</span>
+</h3></summary><article class="example example-like knowl__content"><div class="para" id="ex-pv-annuity-2-1">Lana tells Sabrina she will pay her $200 at the end of each of the next four years. Sabrina says, “Okay, and I will loan you an amount of money now that means you will be paying me 2% annual interest.” They shake hands and Lana starts trying to decide which Criterion Collection discs she will buy with the money. But how much can she spend based on what Sabrina just gave her? (She has already decided on <span class="booktitle">Matewan</span> and <span class="booktitle">Portrait of a Lady on Fire</span> at the very least.)<div class="autopermalink" data-description="Paragraph"><a href="#ex-pv-annuity-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-pv-annuity-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="ex-pv-annuity-3-1">Sabrina gave Lana $761.55.<div class="autopermalink" data-description="Paragraph"><a href="#ex-pv-annuity-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.3.4.1"><a href="#ex-pv-annuity-3" title="Copy heading and permalink for Answer 8.3.4.1" aria-label="Copy heading and permalink for Answer 8.3.4.1">🔗</a></div>
+</div></details><details id="ex-pv-annuity-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-pv-annuity-4-1">
+<div class="para">Since we know that the present value of each payment can be found by dividing by some power of <span class="process-math">\((1+0.02)\)</span> and since we also know that we can simply sum up these present values, the appropriate formula is:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+PV=\dfrac{200}{(1+0.02)}+\dfrac{200}{(1+0.02)^2}+\dfrac{200}{(1+0.02)^3}+\dfrac{200}{(1+0.02)^4}
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-pv-annuity-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.3.4.1"><a href="#ex-pv-annuity-4" title="Copy heading and permalink for Solution 8.3.4.1" aria-label="Copy heading and permalink for Solution 8.3.4.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.3.4: Present Value of 4 Future Payments"><a href="#ex-pv-annuity" title="Copy heading and permalink for Example 8.3.4: Present Value of 4 Future Payments" aria-label="Copy heading and permalink for Example 8.3.4: Present Value of 4 Future Payments">🔗</a></div></article></details><div class="para" id="sec-time-value-18">This sort of calculation is not so bad when there are only a few payments. But what about a large, long-term loan? These can routinely have 360 or 480 payments. You presumably do not have the patience (nor should you!) to write out 360 or 480 terms in a sum. Luckily, algebra can save us quite a bit of work.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-18" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-time-value-19">
+<div class="para">We can make use of a fact from algebra (which relies upon some rather deep principles from calculus) to make things quite a bit nicer for ourselves. Namely, that the following equation is true as long as <span class="process-math">\(r \ne 1\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="eqn-polynomial-division">
+\begin{equation}
+1+r+r^2+\cdots+r^{n-1}=\dfrac{1-r^n}{1-r}\tag{8.3.1}
+\end{equation}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-19" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-time-value-20">
+<div class="para">Perhaps you can see how this helps. We want to know the present value of <em class="emphasis">any</em> number of equal future payments made at consistent intervals. What would the long version of that look like? It would look like this (with our usual variables of <span class="process-math">\(i\)</span> for per-period interest rate, <span class="process-math">\(Q\)</span> for the dollar amount of each payment, and <span class="process-math">\(N\)</span> for the total number of payments):</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-polynomial-division.html">
+\begin{equation*}
+PV=\dfrac{Q}{(1+i)}+\dfrac{Q}{(1+i)^2}+\cdots + \dfrac{Q}{(1+i)^N}
+\end{equation*}
+</div>
+<div class="para">This might not look so promising. But notice that every term has a factor of <span class="process-math">\(\frac{Q}{(1+i)}\)</span> and if we factor this out from each term we get:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-polynomial-division.html">
+\begin{equation*}
+PV=\dfrac{Q}{(1+i)}\left(1+\dfrac{1}{(1+i)}+\dfrac{1}{(1+i)^2}+\cdots + \dfrac{1}{(1+i)^{N-1}}\right)
+\end{equation*}
+</div>
+<div class="para">Which is only a small step from:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-polynomial-division.html">
+\begin{equation*}
+PV=\dfrac{Q}{(1+i)}\left(1+\left(\dfrac{1}{(1+i)}\right)+\left(\dfrac{1}{(1+i)}\right)^2+\cdots + \left(\dfrac{1}{(1+i)}\right)^{N-1}\right)
+\end{equation*}
+</div>
+<div class="para">That portion inside the parentheses now looks promising! As long as <span class="process-math">\(i \ne 0\text{,}\)</span> we can rewrite it using <a href="sec-time-value.html#eqn-polynomial-division" class="xref" data-knowl="./knowl/xref/eqn-polynomial-division.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.3.1">(8.3.1)</a> with <span class="process-math">\(r=\frac{1}{(1+i)}\)</span> and <span class="process-math">\(n=N\)</span> and we get:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-polynomial-division.html">
+\begin{equation*}
+PV=\dfrac{Q}{(1+i)}\left(\dfrac{1-(\frac{1}{1+i})^N}{1-\frac{1}{(1+i)}}\right)
+\end{equation*}
+</div>
+<div class="para">If we then distribute the denominator and simplify the numerator we get:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-polynomial-division.html">
+\begin{equation*}
+PV=\dfrac{Q\left(1-(\frac{1}{1+i})^N\right)}{(1+i)-1}
+\end{equation*}
+</div>
+<div class="para">which then simplifies to:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-polynomial-division.html">
+\begin{equation*}
+PV=\dfrac{Q\left(1-(\frac{1}{1+i})^N \right)}{i}=\dfrac{Q}{i}\left(1-\left(\frac{1}{1+i}\right)^N \right)
+\end{equation*}
+</div>
+<div class="para">The most useful form of this formula is:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-polynomial-division.html" id="eqn-pv-many-future-payments">
+\begin{equation}
+PV=\dfrac{Q \left((1+i)^N-1\right)}{i\left(1+i\right)^N}\tag{8.3.2}
+\end{equation}
+</div>
+<div class="para">We will build some quite useful future formulas from this relationship. It will be especially useful in our analysis of loans and their amortization.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-20" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-pv-many-future-payments" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.3.5</span><span class="period">.</span><span class="space"> </span><span class="title">Present Value of Many Future Payments.</span>
+</h3></summary><article class="example example-like knowl__content"><div class="para" id="ex-pv-many-future-payments-2-1">The Wild Heart Credit Union has agreed to loan money to Clarice at a 4% APR compounded monthly. Clarice will make monthly payments of $1200 for the next 30 years. What is the present value of these future payments which begin one month from now. This present value will constitute the <dfn class="terminology">principal</dfn> of the loan, also often called the <dfn class="terminology">loan amount</dfn>.<div class="autopermalink" data-description="Paragraph"><a href="#ex-pv-many-future-payments-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-pv-many-future-payments-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="ex-pv-many-future-payments-3-1">$251,353.49<div class="autopermalink" data-description="Paragraph"><a href="#ex-pv-many-future-payments-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.3.5.1"><a href="#ex-pv-many-future-payments-3" title="Copy heading and permalink for Answer 8.3.5.1" aria-label="Copy heading and permalink for Answer 8.3.5.1">🔗</a></div>
+</div></details><details id="ex-pv-many-future-payments-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-pv-many-future-payments-4-1">
+<div class="para">The first potential pitfall here is the interest rate. Since it is given to us as a monthly APR, we need to transform it to a monthly effective interest rate. The variable <span class="process-math">\(i\)</span> in this formula must always be the effective rate associated with the interval of time between payments. So, our effective rate can be found by <span class="process-math">\(i=\frac{0.04}{12}\text{.}\)</span> Monthly payments for 30 years means <span class="process-math">\(N=(12)(30)=360\)</span> total payments. Finally, the payments are $1200 each, which means <span class="process-math">\(Q=1200\text{.}\)</span> So when we plug all that into <a href="sec-time-value.html#eqn-pv-many-future-payments" class="xref" data-knowl="./knowl/xref/eqn-pv-many-future-payments.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.3.2">(8.3.2)</a>, we get:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-pv-many-future-payments.html">
+\begin{equation*}
+PV=\dfrac{Q \left((1+i)^N-1\right)}{i\left(1+i\right)^N}=\dfrac{1200 \left((1+\frac{.04}{12})^{360}-1\right)}{(\frac{0.04}{12})\left(1+\frac{0.04}{12}\right)^{360}}
+\end{equation*}
+</div>
+<div class="para">which means:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-pv-many-future-payments.html">
+\begin{equation*}
+PV=251{,}353.49
+\end{equation*}
+</div>
+<div class="para">So the loan amount that Clarice has to use, now, in the present, is $251,353.49.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-pv-many-future-payments-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.3.5.1"><a href="#ex-pv-many-future-payments-4" title="Copy heading and permalink for Solution 8.3.5.1" aria-label="Copy heading and permalink for Solution 8.3.5.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.3.5: Present Value of Many Future Payments"><a href="#ex-pv-many-future-payments" title="Copy heading and permalink for Example 8.3.5: Present Value of Many Future Payments" aria-label="Copy heading and permalink for Example 8.3.5: Present Value of Many Future Payments">🔗</a></div></article></details><div class="para" id="sec-time-value-22">The formula allows us to understand the present value of large numbers of future payments, as long as the payments are equally spaced and the effective interest rate per period remains constant throughout the life of the process. In fact, even if some payments are missed or if the interest rate changes, we can, with some cleverness, still carry out this sort of analysis. But for now we are ready to move on to explore loans.<div class="autopermalink" data-description="Paragraph"><a href="#sec-time-value-22" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<section class="exercises" id="exercises-time-value-money"><h3 class="heading hide-type">
+<span class="type">Exercises</span><span class="space"> </span><span class="codenumber"></span><span class="space"> </span><span class="title">Exercises</span>
+</h3>
+<article class="exercise exercise-like" id="exercises-time-value-money-1"><h4 class="heading"><span class="codenumber">1<span class="period">.</span></span></h4>
+<div class="autopermalink" data-description="Exercise 8.3.1"><a href="#exercises-time-value-money-1" title="Copy heading and permalink for Exercise 8.3.1" aria-label="Copy heading and permalink for Exercise 8.3.1">🔗</a></div></article><article class="exercise exercise-like" id="exercises-time-value-money-2"><h4 class="heading"><span class="codenumber">2<span class="period">.</span></span></h4>
+<div class="autopermalink" data-description="Exercise 8.3.2"><a href="#exercises-time-value-money-2" title="Copy heading and permalink for Exercise 8.3.2" aria-label="Copy heading and permalink for Exercise 8.3.2">🔗</a></div></article><div class="autopermalink" data-description="Exercises 8.3"><a href="#exercises-time-value-money" title="Copy heading and permalink for Exercises 8.3" aria-label="Copy heading and permalink for Exercises 8.3">🔗</a></div></section><div class="autopermalink" data-description="Section 8.3: The Time Value of Money"><a href="#sec-time-value" title="Copy heading and permalink for Section 8.3: The Time Value of Money" aria-label="Copy heading and permalink for Section 8.3: The Time Value of Money">🔗</a></div></section></div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec-loans.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-amortized-loans.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" src="https://runestone.academy/runestone/static/images/RAIcon_cropped.png" alt="Runstone Academy logo"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" src="https://www.mathjax.org/badge/badge-square-2.png" alt="MathJax logo"></a>
+</div>
+</body>
+</html>

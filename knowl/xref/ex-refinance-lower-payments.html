@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.4.6</span><span class="period">.</span><span class="space"> </span><span class="title">Refinancing with a Lower Interest Rate: Lowering Payments.</span>
+</h4>
+<div class="para">Carlos, Jan, and Felix bought a house 11 years ago, and their 40-year loan with monthly payments was for $500,000. They found a rate of 6% compounded monthly. The level payments are $2751.07 with a final drop payment of $2747.49. The Rosethorn Credit Union is offering a monthly APR of 4.5% on monthly-payment loans with term length 30 years or less. The friends wish to refinance their loan by paying off their current loan balance with a new loan at Rosethorn. The new loan will be a 29-year loan to cover the exact outstanding loan balance just after the 132nd payment. What is the loan amount (that is, the outstanding loan balance) for the new loan and what will the new monthly payments be? (Challenge: what would be the drop or balloon payment at the end of the new loan?)<div class="autopermalink" data-description="Paragraph"><a href="#ex-refinance-lower-payments-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para">The outstanding loan balance is $453,219.98, which is also the principal for the new loan. The level payments will be $2334.05 (with a final balloon payment of $2335.92). They reduced their monthly payments by over $400.<div class="autopermalink" data-description="Paragraph"><a href="#ex-refinance-lower-payments-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.4.6.1"><a href="#ex-refinance-lower-payments-3" title="Copy heading and permalink for Answer 8.4.6.1" aria-label="Copy heading and permalink for Answer 8.4.6.1">🔗</a></div>
+</div></details><details class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para">To find the outstanding loan balance after the 132nd payment we can, in this case, use either <a href="sec-amortized-loans.html#eqn-olb-prospective" class="xref" data-knowl="./knowl/xref/eqn-olb-prospective.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.4.2">(8.4.2)</a> or <a href="sec-amortized-loans.html#eqn-olb-retro" class="xref" data-knowl="./knowl/xref/eqn-olb-retro.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.4.3">(8.4.3)</a> since we have been told the amount of the final payment. (If we only knew the level payments we would have to use the retrospective approach.) By using the variable values <span class="process-math">\(i=\frac{0.06}{12}, N=12(40)=480, L=500000, Q=2751.07\text{,}\)</span> and <span class="process-math">\(n=132\)</span> we can compute the balance using <a href="sec-amortized-loans.html#eqn-olb-retro" class="xref" data-knowl="./knowl/xref/eqn-olb-retro.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.4.3">(8.4.3)</a>. If we use all of those, plus <span class="process-math">\(R=2747.49\text{,}\)</span> we can compute the balance using <a href="sec-amortized-loans.html#eqn-olb-prospective" class="xref" data-knowl="./knowl/xref/eqn-olb-prospective.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.4.2">(8.4.2)</a>: $453,219.98.<div class="autopermalink" data-description="Paragraph"><a href="#ex-refinance-lower-payments-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">This will be our new loan amount. As we begin seeking our new level payments, we use <a href="sec-amortized-loans.html#eqn-loan-level-payment" class="xref" data-knowl="./knowl/xref/eqn-loan-level-payment.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.4.1">(8.4.1)</a> with the new rate, term, and loan amount: <span class="process-math">\(i=\frac{0.045}{12}, N=12(29)=348, L=453219.98\text{.}\)</span> This will provide the new monthly payment of $2334.05. The final payment can be found as the amount that will make the present value of it and all the other payments equal to the new loan amount. We can use <a href="sec-time-value.html#eqn-pv-many-future-payments" class="xref" data-knowl="./knowl/xref/eqn-pv-many-future-payments.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.3.2">(8.3.2)</a> to find the present value of all but the last payment. That final payment, which we can call <span class="process-math">\(R\text{,}\)</span> must be valued all the way back at the beginning of this new loan, and for this sort of backward movement through time remember that we divide by powers of <span class="process-math">\((1+i)\text{.}\)</span> So for us, in this case, the present value of the final payment is:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-loan-level-payment.html ./knowl/xref/eqn-pv-many-future-payments.html">
+\begin{equation*}
+\dfrac{R}{(1+i)^N}=\dfrac{R}{(1+\frac{0.045}{12})^{348}}
+\end{equation*}
+</div>
+<div class="para">One can then solve for <span class="process-math">\(R\)</span> in the following equation to learn the value of the final payment:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-loan-level-payment.html ./knowl/xref/eqn-pv-many-future-payments.html">
+\begin{equation*}
+453219.98=\dfrac{2334.05 \left((1+\frac{0.045}{12})^{347}-1\right)}{\frac{0.045}{12}\left(1+\frac{0.045}{12}\right)^{347}}+\dfrac{R}{(1+\frac{0.045}{12})^{348}}
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-refinance-lower-payments-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.4.6.1"><a href="#ex-refinance-lower-payments-4" title="Copy heading and permalink for Solution 8.4.6.1" aria-label="Copy heading and permalink for Solution 8.4.6.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.4.6: Refinancing with a Lower Interest Rate: Lowering Payments"><a href="#ex-refinance-lower-payments" title="Copy heading and permalink for Example 8.4.6: Refinancing with a Lower Interest Rate: Lowering Payments" aria-label="Copy heading and permalink for Example 8.4.6: Refinancing with a Lower Interest Rate: Lowering Payments">🔗</a></div></article><span class="incontext"><a class="internal" href="sec-amortized-loans.html#ex-refinance-lower-payments">in-context</a></span>
+</body>
+</html>

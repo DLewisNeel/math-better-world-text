@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.4.2</span><span class="period">.</span><span class="space"> </span><span class="title">A Loan with Four Payments.</span>
+</h4>
+<div class="para">Werner needs $2000 to finish his documentary. Lotte is a more established filmmaker and agrees to loan the money at only 1% annual interest. The loan is to be repaid over four years and four payments, at the end of each year. The payments are to be as equal as possible.<div class="autopermalink" data-description="Paragraph"><a href="#ex-loan-with-four-payments-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="para">What should the four payments be?<div class="autopermalink" data-description="Paragraph"><a href="#ex-loan-with-four-payments-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para">Werner should pay $512.56 for the first three years. The final payment should be $512.57. (Note: an alternative would be $512.57 for the first three years, followed by a final payment of $512.54.)<div class="autopermalink" data-description="Paragraph"><a href="#ex-loan-with-four-payments-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.4.2.1"><a href="#ex-loan-with-four-payments-3" title="Copy heading and permalink for Answer 8.4.2.1" aria-label="Copy heading and permalink for Answer 8.4.2.1">🔗</a></div>
+</div></details><details class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para logical">
+<div class="para">We must solve for <span class="process-math">\(Q\)</span> in the following equation:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+2000=\frac{Q}{(1+0.01)^1}+\frac{Q}{(1+0.01)^2}+\frac{Q}{(1+0.01)^3}+\frac{Q}{(1+0.01)^4}
+\end{equation*}
+</div>
+<div class="para">This may look slightly unpleasant, until one realizes that the <span class="process-math">\(Q\)</span> can be factored out of each term on the left:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+2000=Q\left(\frac{1}{(1+0.01)^1}+\frac{1}{(1+0.01)^2}+\frac{1}{(1+0.01)^3}+\frac{1}{(1+0.01)^4}\right)
+\end{equation*}
+</div>
+<div class="para">Now we compute that number inside the parentheses (and you will want to keep a lot of digits, generally, in such cases) as 3.901965552. (This is the default number of digits that a spreadsheet program and many calculators will return.)</div>
+<div class="displaymath process-math">
+\begin{equation*}
+2000=Q(3.901965552)
+\end{equation*}
+</div>
+<div class="para">and thus:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+Q=\frac{2000}{3.901965552}=512.5621878
+\end{equation*}
+</div>
+<div class="para">So the level payment rounds to $512.56.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-loan-with-four-payments-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">There is a slight complication here, though. When we check the present value of these payments, what happens?</div>
+<div class="displaymath process-math">
+\begin{equation*}
+PV=\frac{512.56}{(1+0.01)^1}+\frac{512.56}{(1+0.01)^2}+\frac{512.56}{(1+0.01)^3}+\frac{512.56}{(1+0.01)^4}
+\end{equation*}
+</div>
+<div class="para">and thus:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+PV=1999.9915
+\end{equation*}
+</div>
+<div class="para">This rounds to $1999.99. How do we correct for this? By making an adjustment to the final payment. If we increase it by a single cent we find:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+PV=\frac{512.56}{(1+0.01)^1}+\frac{512.56}{(1+0.01)^2}+\frac{512.56}{(1+0.01)^3}+\frac{512.57}{(1+0.01)^4}
+\end{equation*}
+</div>
+<div class="para">and thus:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+PV=2000.0011
+\end{equation*}
+</div>
+<div class="para">Now the loan has been set up in such a way that it matches the conditions set out at the start. The alternative payment scheme suggested above can be similiarly justified, which is left to the reader.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-loan-with-four-payments-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.4.2.1"><a href="#ex-loan-with-four-payments-4" title="Copy heading and permalink for Solution 8.4.2.1" aria-label="Copy heading and permalink for Solution 8.4.2.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.4.2: A Loan with Four Payments"><a href="#ex-loan-with-four-payments" title="Copy heading and permalink for Example 8.4.2: A Loan with Four Payments" aria-label="Copy heading and permalink for Example 8.4.2: A Loan with Four Payments">🔗</a></div></article><span class="incontext"><a class="internal" href="sec-amortized-loans.html#ex-loan-with-four-payments">in-context</a></span>
+</body>
+</html>

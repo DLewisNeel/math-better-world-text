@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Amortized Loans</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<script>
+var runestoneMathReady = new Promise((resolve) => window.rsMathReady = resolve);
+window.MathJax = {
+  "tex": {
+    "inlineMath": [
+      [
+        "\\(",
+        "\\)"
+      ]
+    ],
+    "tags": "none",
+    "tagSide": "right",
+    "tagIndent": ".8em",
+    "packages": {
+      "[+]": [
+        "base",
+        "extpfeil",
+        "ams",
+        "amscd",
+        "color",
+        "newcommand",
+        "knowl"
+      ]
+    }
+  },
+  "options": {
+    "ignoreHtmlClass": "tex2jax_ignore|ignore-math",
+    "processHtmlClass": "process-math"
+  },
+  "chtml": {
+    "scale": 0.98,
+    "mtextInheritFont": true
+  },
+  "loader": {
+    "load": [
+      "input/asciimath",
+      "[tex]/extpfeil",
+      "[tex]/amscd",
+      "[tex]/color",
+      "[tex]/newcommand",
+      "[pretext]/mathjaxknowl3.js"
+    ],
+    "paths": {
+      "pretext": "_static/pretext/js/lib"
+    }
+  },
+  "startup": {
+    pageReady() {
+      return MathJax.startup.defaultPageReady().then(function () {
+      console.log("in ready function");
+      rsMathReady();
+      }
+    )}
+  }
+};
+</script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta property="book:title" content="Mathematics against the Murder of the World">
+<meta property="book:author" content="David Neel">
+<script src="_static/pretext/js/lib/jquery.min.js"></script><script src="_static/pretext/js/lib/jquery.sticky.js"></script><script src="_static/pretext/js/lib/jquery.espy.min.js"></script><script src="_static/pretext/js/pretext.js"></script><script src="_static/pretext/js/pretext_add_on.js?x=1"></script><script src="_static/pretext/js/user_preferences.js"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '7.12.2';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.d2d4c56cb9826035.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.a4a209ed3a55c515.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.b12a7b3f0773ebcd.css">
+<script src="_static/pretext/js/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/pretext_search.js"></script><script src="_static/pretext/js/lib/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body id="mathbetterworld" class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead"><div class="ptx-banner"><div class="title-container">
+<h1 class="heading"><a href="radical-math-for-change.html"><span class="title">Mathematics against the Murder of the World</span> <span class="subtitle">Quantitative Reasoning and the Hidden</span></a></h1>
+<p class="byline">David Neel</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="searchbox">
+<div class="searchwidget"><button id="searchbutton" class="searchbutton button" type="button" title="Search book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<div id="searchresultsplaceholder" class="searchresultsplaceholder" style="display: none">
+<div class="search-results-controls">
+<input aria-label="Search term" id="ptxsearch" class="ptxsearch" type="text" name="terms" placeholder="Search term"><button title="Close search" id="closesearchresults" class="closesearchresults"><span class="material-symbols-outlined">close</span></button>
+</div>
+<h2 class="search-results-heading">Search Results: </h2>
+<div id="searchempty" class="searchempty"><span>No results.</span></div>
+<ol id="searchresults" class="searchresults"></ol>
+</div>
+</div>
+<span class="nav-other-controls"><button id="light-dark-button" class="light-dark-button button" title="Dark Mode"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span class="name">Dark Mode</span></button></span><span class="treebuttons"><a class="previous-button button" href="sec-time-value.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-financial-math.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="ch-sets-logic-intersection.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" class="ptx-sidebar"><nav id="ptx-toc" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-intro.html" class="internal"><span class="codenumber">1</span> <span class="title">Introduction: What is this for?</span></a></div></li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-preliminaries.html" class="internal"><span class="codenumber">2</span> <span class="title">Some Preliminary Concepts</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-percent-proportion.html" class="internal"><span class="codenumber">3</span> <span class="title">Percentages and Proportionality</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-proportion.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Proportion</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-proportion.html#exercises-proportions" class="internal"><span class="codenumber">3.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-percent.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Percent</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-percent.html#subsec-general-fact" class="internal"><span class="codenumber">3.2.1</span> <span class="title">A Useful General Fact about Percents and Proportions</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-percent.html#exercises-percent" class="internal"><span class="codenumber">3.2.2</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-democracy-representation.html" class="internal"><span class="codenumber">4</span> <span class="title">Democracy and Proportional Representation</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-hamilton-jefferson.html" class="internal"><span class="codenumber">4.1</span> <span class="title">The Hamilton and Jefferson Methods of Apportionment</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-hamilton-jefferson.html#subsec-hamilton" class="internal"><span class="codenumber">4.1.1</span> <span class="title">The Hamilton Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-hamilton-jefferson.html#subsec-jefferson" class="internal"><span class="codenumber">4.1.2</span> <span class="title">The Jefferson Method</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-hamilton-jefferson.html#exercises-hamilton-jefferson" class="internal"><span class="codenumber">4.1.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-representation-paradoxes.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Paradoxes</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-representation-paradoxes.html#subsec-alabama-paradox" class="internal"><span class="codenumber">4.2.1</span> <span class="title">The Alabama Paradox</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-representation-paradoxes.html#subsec-population-paradox" class="internal"><span class="codenumber">4.2.2</span> <span class="title">The Population Paradox</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-representation-paradoxes.html#subsec-new-state-paradox" class="internal"><span class="codenumber">4.2.3</span> <span class="title">The New State Paradox</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-webster-huntington.html" class="internal"><span class="codenumber">4.3</span> <span class="title">The Webster and Huntington-Hill Methods of Apportionment</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-webster-huntington.html#subsec-webster" class="internal"><span class="codenumber">4.3.1</span> <span class="title">The Webster Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-webster-huntington.html#subsec-huntington-hill" class="internal"><span class="codenumber">4.3.2</span> <span class="title">The Huntington-Hill Method</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-webster-huntington.html#exercises-webster-huntington" class="internal"><span class="codenumber">4.3.3</span> <span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-weighted-voting.html" class="internal"><span class="codenumber">5</span> <span class="title">Power in Weighted Voting Systems</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="formalizing-weighted.html" class="internal"><span class="codenumber">5.1</span> <span class="title">A Motivating Example and Formalizing Weighted Voting</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-no-power.html" class="internal"><span class="codenumber">5.2</span> <span class="title">The Power of No</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-yes-power.html" class="internal"><span class="codenumber">5.3</span> <span class="title">The Power of Yes</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-voting-methods.html" class="internal"><span class="codenumber">6</span> <span class="title">Avoiding Democratic Distortion: Voting Methods</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-voting-notation.html" class="internal"><span class="codenumber">6.1</span> <span class="title">The Will of the Voters</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-bad-voting.html" class="internal"><span class="codenumber">6.2</span> <span class="title">What Can Go Wrong?</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-fairness-criteria.html" class="internal"><span class="codenumber">6.3</span> <span class="title">Four Ideas of Fairness</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-fairness-criteria.html#subsec-static-fairness" class="internal"><span class="codenumber">6.3.1</span> <span class="title">Static Fairness Criteria</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-fairness-criteria.html#subsec-dynamic-fairness" class="internal"><span class="codenumber">6.3.2</span> <span class="title">Dynamic Fairness Criteria</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-voting-methods.html" class="internal"><span class="codenumber">6.4</span> <span class="title">Four Voting Methods</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-voting-methods.html#subsec-plurality" class="internal"><span class="codenumber">6.4.1</span> <span class="title">The Plurality Method</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-voting-methods.html#subsec-instant-runoff" class="internal"><span class="codenumber">6.4.2</span> <span class="title">Instant Runoff Voting Method</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-methods-and-fairness.html" class="internal"><span class="codenumber">6.5</span> <span class="title">The Satisfaction of Fairness Criteria by Voting Methods</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-gerrymandering.html" class="internal"><span class="codenumber">7</span> <span class="title">Distortion of Representation: Gerrymandering</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-gerry-motivation.html" class="internal"><span class="codenumber">7.1</span> <span class="title">What Would Distortion Look like?</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-gerry-wasted.html" class="internal"><span class="codenumber">7.2</span> <span class="title">One View on Distortion: Wasted Votes</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-gerry-howto.html" class="internal"><span class="codenumber">7.3</span> <span class="title">Distorting on Purpose: How to Gerrymander</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gerry-howto.html#subsec-gerrypacking" class="internal"><span class="codenumber">7.3.1</span> <span class="title">How to Pack</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gerry-howto.html#subsec-gerrycracking" class="internal"><span class="codenumber">7.3.2</span> <span class="title">How to Crack</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-gerry-analysis.html" class="internal"><span class="codenumber">7.4</span> <span class="title">Another View on Distortion: Naturality</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch-financial-math.html" class="internal"><span class="codenumber">8</span> <span class="title">Financial Mathematics</span></a></div>
+<ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-interest.html" class="internal"><span class="codenumber">8.1</span> <span class="title">Interest and Time</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-interest.html#subsec-first-interest-example" class="internal"><span class="codenumber">8.1.1</span> <span class="title">A First Example</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-interest.html#subsec-simple-interest" class="internal"><span class="codenumber">8.1.2</span> <span class="title">Simple Interest</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-interest.html#subsec-compound-interest" class="internal"><span class="codenumber">8.1.3</span> <span class="title">Compound Interest</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-interest.html#subsec-apr-compound" class="internal"><span class="codenumber">8.1.4</span> <span class="title">APR and Compound Interest</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-interest.html#exercises-interest" class="internal"><span class="codenumber">8.1.4</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-interest.html#subsec-yield" class="internal"><span class="codenumber">8.1.5</span> <span class="title">Annual Yield</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-loans.html" class="internal"><span class="codenumber">8.2</span> <span class="title">Understanding Loans</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-loans.html#subsec-single-payment" class="internal"><span class="codenumber">8.2.1</span> <span class="title">Single Payment Loans</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-loans.html#subsec-interest-payment" class="internal"><span class="codenumber">8.2.2</span> <span class="title">Making Interest Payments Along the Way</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-time-value.html" class="internal"><span class="codenumber">8.3</span> <span class="title">The Time Value of Money</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-time-value.html#exercises-time-value-money" class="internal"><span class="codenumber">8.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec-amortized-loans.html" class="internal"><span class="codenumber">8.4</span> <span class="title">Amortized Loans</span></a></div>
+<ul class="structural toc-item-list active">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-amortized-loans.html#subsec-level-payment-loans" class="internal"><span class="codenumber">8.4.1</span> <span class="title">Level Payment Loans</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-amortized-loans.html#exercises-level-payment-loans" class="internal"><span class="codenumber">8.4.1</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-amortized-loans.html#subsec-loan-balance" class="internal"><span class="codenumber">8.4.2</span> <span class="title">Outstanding Loan Balance During the Loan Term</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-amortized-loans.html#subsec-loan-refinance" class="internal"><span class="codenumber">8.4.3</span> <span class="title">How and Why to Refinance a Loan</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-sets-logic-intersection.html" class="internal"><span class="codenumber">9</span> <span class="title">The Intersction of Logic and Sets</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-historical-introduction.html" class="internal"><span class="codenumber">9.1</span> <span class="title">Intersectionality in Context</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-probability.html" class="internal"><span class="codenumber">10</span> <span class="title">How Likely is Some Occurrence?</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-gambling-history.html" class="internal"><span class="codenumber">10.1</span> <span class="title">Fermat and Pascal: Fleeing the Cops</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-equally-likely.html" class="internal"><span class="codenumber">10.2</span> <span class="title">Equally Likely Outcomes</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-counting-techniques.html" class="internal"><span class="codenumber">10.3</span> <span class="title">Counting Techniques</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-conditional.html" class="internal"><span class="codenumber">10.4</span> <span class="title">Multi-Stage Processes and Probability</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-marx-models.html" class="internal"><span class="codenumber">11</span> <span class="title">Marx and his Mathematical Models</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-statistics.html" class="internal"><span class="codenumber">12</span> <span class="title">Statistics: Summarizing and Hypothesizing</span></a></div>
+<ul class="structural toc-item-list"><li class="toc-item toc-section"><div class="toc-title-box"><a href="ch-statistics-2.html" class="internal"><span class="codenumber">12.1</span> <span class="title">A Dizzyingly Complex World</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-expected-value.html" class="internal"><span class="codenumber">13</span> <span class="title">Average Outcomes of Uncertain Processes</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-expected-value.html" class="internal"><span class="codenumber">13.1</span> <span class="title">Expected Value</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-expected-applications.html" class="internal"><span class="codenumber">13.2</span> <span class="title">Applications of Expected Value</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-expected-applications.html#subsec-fair-games" class="internal"><span class="codenumber">13.2.1</span> <span class="title">When is a Game of Chance Fair?</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-expected-applications.html#subsec-pooled-risk" class="internal"><span class="codenumber">13.2.2</span> <span class="title">How to Plan for Pooled Risk</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="app-counting.html" class="internal"><span class="codenumber">A</span> <span class="title">Counting Techniques</span></a></div></li>
+<li class="toc-item toc-appendix"><div class="toc-title-box"><a href="app-set-theory.html" class="internal"><span class="codenumber">B</span> <span class="title">The Idea of a Set</span></a></div></li>
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="backmatter-4.html" class="internal"><span class="title">Colophon</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="section" id="sec-amortized-loans"><h2 class="heading hide-type">
+<span class="type">Section</span><span class="space"> </span><span class="codenumber">8.4</span><span class="space"> </span><span class="title">Amortized Loans</span>
+</h2>
+<section class="introduction" id="sec-amortized-loans-2"><div class="para" id="sec-amortized-loans-2-1">In <a href="sec-loans.html" class="internal" title="Section 8.2: Understanding Loans">Section 8.2</a> we learned about making interest payments in such a way that we could then make a final interest payment plus the originally loaned amount at the end of the process. This might be reasonable in some situations, but depending on the original loan amount, might be rather unreasonable. For example, if one were to use a loan to buy a house for $700,000 (which is below the median sale price and below the median asking price in Seattle in 2025, according to Zillow) one would have to plan rather carefully to make sure one was able to make a payment of $700,000 (plus an interest payment!) at the end of the loan period. Most people do not have this amount sitting around in their savings account. Further, such a large payment at the very end of the process makes the loan agreement more risky in the eyes of the granter of the loan. (What happens if the borrower refuses or cannot pay that extremely large last payment?)<div class="autopermalink" data-description="Paragraph"><a href="#sec-amortized-loans-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-amortized-loans-2-2">With this in mind, what is more usual is to spread out the intermittent payments so that they are all the same amount, or at least as close the same amount as is possible. It turns out that the fact that all payments must be rounded to the nearest cent will have some effect on our quest for every payment to be exactly the same. (Why might this be?)<div class="autopermalink" data-description="Paragraph"><a href="#sec-amortized-loans-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="subsection" id="subsec-level-payment-loans"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">8.4.1</span><span class="space"> </span><span class="title">Level Payment Loans</span>
+</h3>
+<div class="para" id="subsec-level-payment-loans-2">We will balance two important goals for ourselves in this section. First, we wish to learn how to construct a loan. That is, we will establish how to set up a series of future payments, from borrower to creditor, that will have equal present value to the loan amount that will be given to the borrower in the present. Simply: borrower gets money now, what money does the borrower pay in the future? Naturally, this will depend upon how many future payments there are, how frequently those future payments will occur, and what effective interest rate, per payment period, is in effect.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-level-payment-loans-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-level-payment-loans-3">The number of ways a loan could be repayed is essentially infinite, dependent only upon how creatively the borrower and creditor wish to be in agreeing to the exchange of payments. Note, also, that these two parties need not even ever mention an interest rate. They could agree to the payments and simply shake hands and move on. (It is true that once those payments have been agreed to there is some implied interest rate (or, weirdly, possibly more than one!) that goes along with the loan, but these sorts of calculations, at least from scratch, are beyond the scope of this text.)<div class="autopermalink" data-description="Paragraph"><a href="#subsec-level-payment-loans-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-loan-zero" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.4.1</span><span class="period">.</span><span class="space"> </span><span class="title">A Loan Between Friends.</span>
+</h4></summary><article class="example example-like knowl__content"><div class="para" id="ex-loan-zero-2-1">Agnes has a chance to make a short film but needs another $1000. Her friend Jean-Luc can spare the money now, and wants to be repaid in three payments: $333.33 at the end of the first year, $333.33 at the end of the second year, and $333.34 at the end of the third year. What interest rate is Jean-Luc charging Agnes?<div class="autopermalink" data-description="Paragraph"><a href="#ex-loan-zero-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-loan-zero-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="ex-loan-zero-3-1">The interest rate is 0%. They are friends, after all.<div class="autopermalink" data-description="Paragraph"><a href="#ex-loan-zero-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.4.1.1"><a href="#ex-loan-zero-3" title="Copy heading and permalink for Answer 8.4.1.1" aria-label="Copy heading and permalink for Answer 8.4.1.1">🔗</a></div>
+</div></details><details id="ex-loan-zero-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para" id="ex-loan-zero-4-1">We can see the interest rate must be 0% precisely because the amount she repays is exactly equal to the loan amount. Notice that, though we will often seek to keep the payments all of equal size, even for a short-term loan like this, it will not always be possible. This is because we must round to the nearest cent.<div class="autopermalink" data-description="Paragraph"><a href="#ex-loan-zero-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.4.1.1"><a href="#ex-loan-zero-4" title="Copy heading and permalink for Solution 8.4.1.1" aria-label="Copy heading and permalink for Solution 8.4.1.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.4.1: A Loan Between Friends"><a href="#ex-loan-zero" title="Copy heading and permalink for Example 8.4.1: A Loan Between Friends" aria-label="Copy heading and permalink for Example 8.4.1: A Loan Between Friends">🔗</a></div></article></details><div class="para" id="subsec-level-payment-loans-5">More usually, there is a positive interest rate associated with a loan. Let us consider a simple one.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-level-payment-loans-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-loan-with-four-payments" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.4.2</span><span class="period">.</span><span class="space"> </span><span class="title">A Loan with Four Payments.</span>
+</h4></summary><article class="example example-like knowl__content"><div class="para" id="ex-loan-with-four-payments-2-1">Werner needs $2000 to finish his documentary. Lotte is a more established filmmaker and agrees to loan the money at only 1% annual interest. The loan is to be repaid over four years and four payments, at the end of each year. The payments are to be as equal as possible.<div class="autopermalink" data-description="Paragraph"><a href="#ex-loan-with-four-payments-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="para" id="ex-loan-with-four-payments-2-2">What should the four payments be?<div class="autopermalink" data-description="Paragraph"><a href="#ex-loan-with-four-payments-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-loan-with-four-payments-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="ex-loan-with-four-payments-3-1">Werner should pay $512.56 for the first three years. The final payment should be $512.57. (Note: an alternative would be $512.57 for the first three years, followed by a final payment of $512.54.)<div class="autopermalink" data-description="Paragraph"><a href="#ex-loan-with-four-payments-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.4.2.1"><a href="#ex-loan-with-four-payments-3" title="Copy heading and permalink for Answer 8.4.2.1" aria-label="Copy heading and permalink for Answer 8.4.2.1">🔗</a></div>
+</div></details><details id="ex-loan-with-four-payments-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para logical" id="ex-loan-with-four-payments-4-1">
+<div class="para">We must solve for <span class="process-math">\(Q\)</span> in the following equation:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+2000=\frac{Q}{(1+0.01)^1}+\frac{Q}{(1+0.01)^2}+\frac{Q}{(1+0.01)^3}+\frac{Q}{(1+0.01)^4}
+\end{equation*}
+</div>
+<div class="para">This may look slightly unpleasant, until one realizes that the <span class="process-math">\(Q\)</span> can be factored out of each term on the left:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+2000=Q\left(\frac{1}{(1+0.01)^1}+\frac{1}{(1+0.01)^2}+\frac{1}{(1+0.01)^3}+\frac{1}{(1+0.01)^4}\right)
+\end{equation*}
+</div>
+<div class="para">Now we compute that number inside the parentheses (and you will want to keep a lot of digits, generally, in such cases) as 3.901965552. (This is the default number of digits that a spreadsheet program and many calculators will return.)</div>
+<div class="displaymath process-math">
+\begin{equation*}
+2000=Q(3.901965552)
+\end{equation*}
+</div>
+<div class="para">and thus:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+Q=\frac{2000}{3.901965552}=512.5621878
+\end{equation*}
+</div>
+<div class="para">So the level payment rounds to $512.56.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-loan-with-four-payments-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-loan-with-four-payments-4-2">
+<div class="para">There is a slight complication here, though. When we check the present value of these payments, what happens?</div>
+<div class="displaymath process-math">
+\begin{equation*}
+PV=\frac{512.56}{(1+0.01)^1}+\frac{512.56}{(1+0.01)^2}+\frac{512.56}{(1+0.01)^3}+\frac{512.56}{(1+0.01)^4}
+\end{equation*}
+</div>
+<div class="para">and thus:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+PV=1999.9915
+\end{equation*}
+</div>
+<div class="para">This rounds to $1999.99. How do we correct for this? By making an adjustment to the final payment. If we increase it by a single cent we find:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+PV=\frac{512.56}{(1+0.01)^1}+\frac{512.56}{(1+0.01)^2}+\frac{512.56}{(1+0.01)^3}+\frac{512.57}{(1+0.01)^4}
+\end{equation*}
+</div>
+<div class="para">and thus:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+PV=2000.0011
+\end{equation*}
+</div>
+<div class="para">Now the loan has been set up in such a way that it matches the conditions set out at the start. The alternative payment scheme suggested above can be similiarly justified, which is left to the reader.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-loan-with-four-payments-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.4.2.1"><a href="#ex-loan-with-four-payments-4" title="Copy heading and permalink for Solution 8.4.2.1" aria-label="Copy heading and permalink for Solution 8.4.2.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.4.2: A Loan with Four Payments"><a href="#ex-loan-with-four-payments" title="Copy heading and permalink for Example 8.4.2: A Loan with Four Payments" aria-label="Copy heading and permalink for Example 8.4.2: A Loan with Four Payments">🔗</a></div></article></details><div class="para" id="subsec-level-payment-loans-7">The unequal final payment, even on this loan with a limited number of payments, is an important thing to consider. It turns out that because the monetary system has the cent as its lowest denomination, every payment must be rounded to the nearest cent. This rounding, once it has occurred over some number of payments, has a cumulative effect that must be accounted for. The most usual way to account for this is by making the final payment either larger, which is called a <dfn class="terminology">balloon payment</dfn>, or smaller, which is called a <dfn class="terminology">drop payment</dfn>. You can probably when each will occur. If the payments along the way were rounded down, then it is likely that a balloon payment will be needed. On the other hand, if they were rounded up along the way, a drop payment will suffice to fully retire the debt on the original loan amount (which, remember, is also called the principal).<div class="autopermalink" data-description="Paragraph"><a href="#subsec-level-payment-loans-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-level-payment-loans-8">The overarching principle remains consistent: we are seeking payments, as level as possible, that will have a present value that is equal, to the nearest cent, to the original loan amount.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-level-payment-loans-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-level-payment-loans-9">The usual approach, in this case, is to find the level payment using the present value formula, which can be set up in a general way. (We solved it for this payment in <a href="sec-amortized-loans.html#ex-loan-with-four-payments" class="xref" data-knowl="./knowl/xref/ex-loan-with-four-payments.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 8.4.2: A Loan with Four Payments">Example 8.4.2</a> but we can generalize what we did there.)<div class="autopermalink" data-description="Paragraph"><a href="#subsec-level-payment-loans-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-level-payment-loans-10">
+<div class="para">Since <a href="sec-time-value.html#eqn-pv-many-future-payments" class="xref" data-knowl="./knowl/xref/eqn-pv-many-future-payments.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.3.2">(8.3.2)</a>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-pv-many-future-payments.html">
+\begin{equation*}
+PV=\dfrac{Q \left((1+i)^N-1\right)}{i\left(1+i\right)^N}
+\end{equation*}
+</div>
+<div class="para">can, in this context, be understood as an equation where the present value is the loan amount:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-pv-many-future-payments.html">
+\begin{equation*}
+L=\dfrac{Q \left((1+i)^N-1\right)}{i\left(1+i\right)^N}
+\end{equation*}
+</div>
+<div class="para">Now we may solve for <span class="process-math">\(Q\text{,}\)</span> keeping in mind that because we will be rounding to the nearest cent, it will only tell us the correct payment for all but the last payment. (Remember, the last payment usually needs to be adjusted, up or down, to allow the debt to be retired exactly with the last payment.)</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-level-payment-loans-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-level-payment-loans-11">
+<div class="para">First we note that <span class="process-math">\(Q\)</span> can be viewed as multiplied by the rest of the formula:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+L=Q\dfrac{\left((1+i)^N-1\right)}{i\left(1+i\right)^N}
+\end{equation*}
+</div>
+<div class="para">Then we can divide both sides by that large complicated fraction which leaves the level payment alone (once we also swap the sides of the equation for easier reading):</div>
+<div class="displaymath process-math">
+\begin{equation*}
+Q=\dfrac{L}{\frac{(1+i)^N-1}{i(1+i)^N}}
+\end{equation*}
+</div>
+<div class="para">This can be simplified if one recalls algebraic rules about dividing by a fraction:</div>
+<div class="displaymath process-math" id="eqn-loan-level-payment">
+\begin{equation}
+Q=\dfrac{L(i\left(1+i\right)^N)}{(1+i)^N-1}\tag{8.4.1}
+\end{equation}
+</div>
+<div class="para">Once the majority of the level payments have been computed in this way, the final payment can be computed by making sure that the present value (that is, for <span class="process-math">\(t=0\)</span>) of all the payments, including the last one, equals the original loan amount.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-level-payment-loans-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<section class="exercises" id="exercises-level-payment-loans"><h4 class="heading hide-type">
+<span class="type">Exercises</span><span class="space"> </span><span class="codenumber"></span><span class="space"> </span><span class="title">Exercises</span>
+</h4>
+<article class="exercise exercise-like" id="exercises-level-payment-loans-1"><h5 class="heading"><span class="codenumber">1<span class="period">.</span></span></h5>
+<div class="autopermalink" data-description="Exercise 8.4.1.1"><a href="#exercises-level-payment-loans-1" title="Copy heading and permalink for Exercise 8.4.1.1" aria-label="Copy heading and permalink for Exercise 8.4.1.1">🔗</a></div></article><article class="exercise exercise-like" id="exercises-level-payment-loans-2"><h5 class="heading"><span class="codenumber">2<span class="period">.</span></span></h5>
+<div class="autopermalink" data-description="Exercise 8.4.1.2"><a href="#exercises-level-payment-loans-2" title="Copy heading and permalink for Exercise 8.4.1.2" aria-label="Copy heading and permalink for Exercise 8.4.1.2">🔗</a></div></article><div class="autopermalink" data-description="Exercises 8.4.1"><a href="#exercises-level-payment-loans" title="Copy heading and permalink for Exercises 8.4.1" aria-label="Copy heading and permalink for Exercises 8.4.1">🔗</a></div></section><div class="autopermalink" data-description="Subsection 8.4.1: Level Payment Loans"><a href="#subsec-level-payment-loans" title="Copy heading and permalink for Subsection 8.4.1: Level Payment Loans" aria-label="Copy heading and permalink for Subsection 8.4.1: Level Payment Loans">🔗</a></div></section><section class="subsection" id="subsec-loan-balance"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">8.4.2</span><span class="space"> </span><span class="title">Outstanding Loan Balance During the Loan Term</span>
+</h3>
+<div class="para" id="subsec-loan-balance-2">When we speak of the <dfn class="terminology">amortization</dfn> of a loan, this refers to our ability to discern, throughout the process of repaying the loan, the current state of how much is owed, and, based on this, how each payment is split into one portion that covers the newly accrued interest and another portion that reduces the original amount owed. In some ways, this might seem to be merely additional bookkeeping without much purpose. After all, once the two parties have agreed upon a repayment scheme, what else is there to know?<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-balance-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-loan-balance-3">But of course, situations can change. What happens if the buyers who are living in the house must move to another city? Then the house will often need to be sold. If the house is sold for $700,000 and the buyers used a loan to purchase the home for $600,000 four years ago, what should happen? The buyers have been making payments and, in usual cases, those payments will have consistently exceeded what they owed in interest, so the original amount they owe to the bank should now be less than $600,000. But how much less?<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-balance-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-loan-balance-4">In simplest terms, and leaving aside the infamous “closing costs” (which can be accounted for later, once we have understood the basics) the original buyers, who are now selling the home for $700,000, will take some of that $700,000 to pay off their remaining debt to the bank. The rest, beyond that amount, they get to keep. Often they will need this money to put forward toward their next house, but the money is theirs to use how they see fit.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-balance-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-loan-balance-5">We are left, then, with the question of how to determine how much of the house is owned by the bank and how much is owned by the buyers at any moment along the way. Well, perhaps not at <em class="emphasis">any</em> moment. We will focus on determining what the <dfn class="terminology">outstanding loan balance</dfn> is in the instant just after a payment has been made.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-balance-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-loan-balance-6">There are two ways we can determine the current outstanding loan balance. Though one will usually be easier to compute than the other, the ability to understand the rational basis for each, within this overarching system of credit and debt, will help to solidify our intuition about the system.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-balance-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-olb-prospective"><h4 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">8.4.3</span><span class="period">.</span>
+</h4>
+<div class="para logical" id="def-olb-prospective-1-1">
+<div class="para">The outstanding loan balance (prospective version) just after the <span class="process-math">\(n\)</span>th payment is defined to be the <span class="process-math">\(t=n\)</span> present value of the remaining payments, under the effective per period interest rate of the original loan agreement. Thus if the level payments are <span class="process-math">\(Q\)</span> dollars, the last payment is <span class="process-math">\(R\text{,}\)</span> the total number of payments is <span class="process-math">\(N\text{,}\)</span> and the per-period interest rate is <span class="process-math">\(i\text{,}\)</span> then the outstanding loan balance is:</div>
+<div class="displaymath process-math" id="eqn-olb-prospective">
+\begin{equation}
+OLB_{pro}=\dfrac{Q \left((1+i)^{(N-n-1)}-1\right)}{i(1+i)^{(N-n-1)}}+\dfrac{R}{(1+i)^{(N-n)}}\tag{8.4.2}
+\end{equation}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#def-olb-prospective-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Definition 8.4.3"><a href="#def-olb-prospective" title="Copy heading and permalink for Definition 8.4.3" aria-label="Copy heading and permalink for Definition 8.4.3">🔗</a></div></article><div class="para" id="subsec-loan-balance-8">This is called the prospective version because it is “looking forward” at the future payments. Now, this could be quite a tedious computation, if not for the fact that we derived and understood <a href="sec-time-value.html#eqn-pv-many-future-payments" class="xref" data-knowl="./knowl/xref/eqn-pv-many-future-payments.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.3.2">(8.3.2)</a>. Indeed, the computation shown in <a href="sec-time-value.html#ex-pv-many-future-payments" class="xref" data-knowl="./knowl/xref/ex-pv-many-future-payments.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 8.3.5: Present Value of Many Future Payments">Example 8.3.5</a> serves as an excellent first example of computing an outstanding loan balance in this way. After all, the original loan amount, or principal, is also always the first outstanding loan balance.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-balance-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-loan-balance-9">But perhaps you have already noticed a slight problem here. The formula we use for the present value of a large number of future payments relies upon all of those payments being exactly equal. Yet we have seen that even in relatively short-term loans, we quickly arrive at a situation where the final payment has to be adjusted up or down to fully retire the debt. There are ways to adjust for this, but they can be somewhat algebraically and conceptually complex.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-balance-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-loan-balance-10">We can avoid this complexity by using the retrospective (that is, “looking backwards”) version of outstanding loan balance.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-balance-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-olb-retrospective"><h4 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">8.4.4</span><span class="period">.</span>
+</h4>
+<div class="para logical" id="def-olb-retrospective-1-1">
+<div class="para">The outstanding loan balance (retrospective version) just after the <span class="process-math">\(n\)</span>th payment, can be found by computing the <span class="process-math">\(t=0\)</span> present value of all payments made so far, subtracting this present value from the original loan amount, and then computing the <span class="process-math">\(t=n\)</span> value of this difference under the effective per period interest rate of the original loan agreement. Thus if the payments are <span class="process-math">\(Q\)</span> dollars, the per-period interest rate is <span class="process-math">\(i\text{,}\)</span> and the original loan amount is <span class="process-math">\(L\)</span> then the outstanding loan balance is:</div>
+<div class="displaymath process-math" id="eqn-olb-retro">
+\begin{equation}
+OLB_{retro}=(1+i)^n\left(L - \dfrac{Q \left((1+i)^n-1\right)}{i(1+i)^n}\right)\tag{8.4.3}
+\end{equation}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#def-olb-retrospective-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Definition 8.4.4"><a href="#def-olb-retrospective" title="Copy heading and permalink for Definition 8.4.4" aria-label="Copy heading and permalink for Definition 8.4.4">🔗</a></div></article><div class="para" id="subsec-loan-balance-12"><div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-balance-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="para logical" id="subsec-loan-balance-13">
+<div class="para">One last way of thinking of the retrospective version of the outstanding loan balance is as follows. This way of computing gives an equivalent amount as the one given in <a href="sec-amortized-loans.html#def-olb-retrospective" class="xref" data-knowl="./knowl/xref/def-olb-retrospective.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 8.4.4">Definition 8.4.4</a> but some may find this way of thinking of the computation as more intuitive. The intuition here is the following: Take the original loan amount, think about how it would have grown, absent any payments, in the time so far.</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-olb-retrospective.html ./knowl/xref/eqn-pv-many-future-payments.html">
+\begin{equation*}
+L(1+i)^n
+\end{equation*}
+</div>
+<div class="para">This is the amount that would be owed at time <span class="process-math">\(t=N\)</span> if no payments had been made. But they have been made! So how do we give credit for those payments? We find their present value at <span class="process-math">\(t=0\)</span> using our standard present value formula, <a href="sec-time-value.html#eqn-pv-many-future-payments" class="xref" data-knowl="./knowl/xref/eqn-pv-many-future-payments.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.3.2">(8.3.2)</a>, and then we move this forward in time to <span class="process-math">\(t=N\text{.}\)</span> This number can then be subtracted from the moved-forward value of the original loan amount.</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def-olb-retrospective.html ./knowl/xref/eqn-pv-many-future-payments.html">
+\begin{equation*}
+OLB_{retro}=L(1+i)^n - \left(\dfrac{Q \left((1+i)^n-1\right)}{i\left(1+i\right)^n}\right)(1+i)^n
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-balance-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-loan-balance-14">Once this perspective has been unlocked, this ability to say, coherently, in touch with all the particulars of the financial agreement, how much is owed at any point in the process, we can answer all sorts of other questions. We can, for example, determine just how much of each payment is going towards interest and how much towards the principal. This can be interesting from a bookkeeping perspective and does, in the USA, sometimes have tax implications. But our primary interest in being able to find the outstanding loan balance was to be able to asnwer questions about how to adjudicate questions of who owns how much of the asset in the in-between time when the loan is not fully paid off.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-balance-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-loan-balance-15">We will explore these questions in the next section.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-balance-15" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Subsection 8.4.2: Outstanding Loan Balance During the Loan Term"><a href="#subsec-loan-balance" title="Copy heading and permalink for Subsection 8.4.2: Outstanding Loan Balance During the Loan Term" aria-label="Copy heading and permalink for Subsection 8.4.2: Outstanding Loan Balance During the Loan Term">🔗</a></div></section><section class="subsection" id="subsec-loan-refinance"><h3 class="heading hide-type">
+<span class="type">Subsection</span><span class="space"> </span><span class="codenumber">8.4.3</span><span class="space"> </span><span class="title">How and Why to Refinance a Loan</span>
+</h3>
+<div class="para" id="subsec-loan-refinance-2">We will approach the final question around loans with a two-stage approach. First, we will establish how to make sense of a situation where the underlying asset (usually a house) is sold while the loan is still being paid off. The reason, again, why this can be a somewhat complicated situation is that at this moment part of the house belongs to the person paying off the loan and part of the house belongs to the bank. (We are leaving aside a detailed analysis of the underlying legal framework to keep the discussion of the financial aspect as clear as possible.)<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-loan-refinance-3">The good news is that understanding this situation only relies upon careful deployment of the ideas we have already developed. So let us begin with an example:<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-sell-house" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.4.5</span><span class="period">.</span><span class="space"> </span><span class="title">Selling a House During the Loan Term.</span>
+</h4></summary><article class="example example-like knowl__content"><div class="para" id="ex-sell-house-2-1">Amanda and Naomi bought their home over nine years ago using a 30-year $400,000 loan from Fedal Credit Union. The APR for their loan is 5% compounded monthly. They are making monthly payments of $2,147.29. Their final payment will be $2,144.37. If they sell the house for $500,000 just after their 111th payment, how much of that money must they pay to the bank to pay off their loan and how much are they left with? (There are various legal and processing fees usually called “closing costs” but we will ignore them for now.)<div class="autopermalink" data-description="Paragraph"><a href="#ex-sell-house-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-sell-house-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="ex-sell-house-3-1">They must pay $332,345.85 to the bank and have $167,654.15 remaining afterwards.<div class="autopermalink" data-description="Paragraph"><a href="#ex-sell-house-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.4.5.1"><a href="#ex-sell-house-3" title="Copy heading and permalink for Answer 8.4.5.1" aria-label="Copy heading and permalink for Answer 8.4.5.1">🔗</a></div>
+</div></details><details id="ex-sell-house-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para" id="ex-sell-house-4-1">The whole question hinges on how much of the loan remains to be paid, that is, on the outstanding loan balance just after the 111th payment. We can compute that using either <a href="sec-amortized-loans.html#eqn-olb-prospective" class="xref" data-knowl="./knowl/xref/eqn-olb-prospective.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.4.2">(8.4.2)</a> or <a href="sec-amortized-loans.html#eqn-olb-retro" class="xref" data-knowl="./knowl/xref/eqn-olb-retro.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.4.3">(8.4.3)</a>. From the description of the loan in the problem we know that there will be <span class="process-math">\(N=12(30)=360\)</span> total payments. The payment amounts will usually be <span class="process-math">\(Q=2147.29\)</span> and the last payment will be <span class="process-math">\(R=2144.37\text{.}\)</span> The original loan amount is <span class="process-math">\(L=400000\text{.}\)</span> Finally, the per-interval effective interest rate is <span class="process-math">\(i=\frac{0.05}{12}\)</span> and we know we are looking for the outstanding loan balance just after the 111th payment, so <span class="process-math">\(n=111\text{.}\)</span><div class="autopermalink" data-description="Paragraph"><a href="#ex-sell-house-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex-sell-house-4-2">Once those values are provided to either of the outstanding loan balance formulas we find that that balance is $332,345.85.<div class="autopermalink" data-description="Paragraph"><a href="#ex-sell-house-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-sell-house-4-3">
+<div class="para">From here, the last step is simple. They have just received $500,000 and they owe $332,345.85. To find what is left over we need only subtract:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+500000-332345.85=167654.15
+\end{equation*}
+</div>
+<div class="para">So Amanda and Naomi have $167,654.15 available to them, either to put towards their next home or to use for other purposes.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-sell-house-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.4.5.1"><a href="#ex-sell-house-4" title="Copy heading and permalink for Solution 8.4.5.1" aria-label="Copy heading and permalink for Solution 8.4.5.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.4.5: Selling a House During the Loan Term"><a href="#ex-sell-house" title="Copy heading and permalink for Example 8.4.5: Selling a House During the Loan Term" aria-label="Copy heading and permalink for Example 8.4.5: Selling a House During the Loan Term">🔗</a></div></article></details><div class="para" id="subsec-loan-refinance-5">Now that we have a rationale for how to understand a current state of affairs partway through a loan payment process, we are prepared to understand one last key process. Once more, we will discuss this in the specific context of a home loan, but the principles would apply without adjustment to other loans.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-loan-refinance-6">We have restricted our exploration of financial matters using the somewhat artificial assumption of a relatively static financial reality. In fact, there are many financial institutions, offering many different sorts of loans or lines of credit. Conditions change over time as well, each economic forecast altering the financial landscape, nudging interest rates up or down.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-loan-refinance-7">And when interest rates decrease? That may provide an opportunity for someone currently paying off a loan. If you are paying off a loan with an APR of 5% monthly and find yourself with a chance to borrow money for 4% monthly, there is a chance you can reduce your payments or decrease the number of future payments and pay off your loan early. How? By taking out a new loan at the lower rate. (Because of the previously mentioned closing costs for a loan, it will not be quite so simple as merely comparing the rates. This is why we say there is a chance rather than a certainty of a benefit.)<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-loan-refinance-8">This all relies upon the work we did in developing our understanding of the outstanding loan balance partway through the process of paying off an amortized loan. Because we can say how much debt remains at any intermediate point along the way of the repayment process, the debtor can be looking around for other loans that might be used to pay off that debt in an advantageous way.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-loan-refinance-9">But let us explore this by way of a couple examples.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="ex-refinance-lower-payments" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.4.6</span><span class="period">.</span><span class="space"> </span><span class="title">Refinancing with a Lower Interest Rate: Lowering Payments.</span>
+</h4></summary><article class="example example-like knowl__content"><div class="para" id="ex-refinance-lower-payments-2-1">Carlos, Jan, and Felix bought a house 11 years ago, and their 40-year loan with monthly payments was for $500,000. They found a rate of 6% compounded monthly. The level payments are $2751.07 with a final drop payment of $2747.49. The Rosethorn Credit Union is offering a monthly APR of 4.5% on monthly-payment loans with term length 30 years or less. The friends wish to refinance their loan by paying off their current loan balance with a new loan at Rosethorn. The new loan will be a 29-year loan to cover the exact outstanding loan balance just after the 132nd payment. What is the loan amount (that is, the outstanding loan balance) for the new loan and what will the new monthly payments be? (Challenge: what would be the drop or balloon payment at the end of the new loan?)<div class="autopermalink" data-description="Paragraph"><a href="#ex-refinance-lower-payments-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-refinance-lower-payments-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="ex-refinance-lower-payments-3-1">The outstanding loan balance is $453,219.98, which is also the principal for the new loan. The level payments will be $2334.05 (with a final balloon payment of $2335.92). They reduced their monthly payments by over $400.<div class="autopermalink" data-description="Paragraph"><a href="#ex-refinance-lower-payments-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.4.6.1"><a href="#ex-refinance-lower-payments-3" title="Copy heading and permalink for Answer 8.4.6.1" aria-label="Copy heading and permalink for Answer 8.4.6.1">🔗</a></div>
+</div></details><details id="ex-refinance-lower-payments-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para" id="ex-refinance-lower-payments-4-1">To find the outstanding loan balance after the 132nd payment we can, in this case, use either <a href="sec-amortized-loans.html#eqn-olb-prospective" class="xref" data-knowl="./knowl/xref/eqn-olb-prospective.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.4.2">(8.4.2)</a> or <a href="sec-amortized-loans.html#eqn-olb-retro" class="xref" data-knowl="./knowl/xref/eqn-olb-retro.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.4.3">(8.4.3)</a> since we have been told the amount of the final payment. (If we only knew the level payments we would have to use the retrospective approach.) By using the variable values <span class="process-math">\(i=\frac{0.06}{12}, N=12(40)=480, L=500000, Q=2751.07\text{,}\)</span> and <span class="process-math">\(n=132\)</span> we can compute the balance using <a href="sec-amortized-loans.html#eqn-olb-retro" class="xref" data-knowl="./knowl/xref/eqn-olb-retro.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.4.3">(8.4.3)</a>. If we use all of those, plus <span class="process-math">\(R=2747.49\text{,}\)</span> we can compute the balance using <a href="sec-amortized-loans.html#eqn-olb-prospective" class="xref" data-knowl="./knowl/xref/eqn-olb-prospective.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.4.2">(8.4.2)</a>: $453,219.98.<div class="autopermalink" data-description="Paragraph"><a href="#ex-refinance-lower-payments-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex-refinance-lower-payments-4-2">
+<div class="para">This will be our new loan amount. As we begin seeking our new level payments, we use <a href="sec-amortized-loans.html#eqn-loan-level-payment" class="xref" data-knowl="./knowl/xref/eqn-loan-level-payment.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.4.1">(8.4.1)</a> with the new rate, term, and loan amount: <span class="process-math">\(i=\frac{0.045}{12}, N=12(29)=348, L=453219.98\text{.}\)</span> This will provide the new monthly payment of $2334.05. The final payment can be found as the amount that will make the present value of it and all the other payments equal to the new loan amount. We can use <a href="sec-time-value.html#eqn-pv-many-future-payments" class="xref" data-knowl="./knowl/xref/eqn-pv-many-future-payments.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.3.2">(8.3.2)</a> to find the present value of all but the last payment. That final payment, which we can call <span class="process-math">\(R\text{,}\)</span> must be valued all the way back at the beginning of this new loan, and for this sort of backward movement through time remember that we divide by powers of <span class="process-math">\((1+i)\text{.}\)</span> So for us, in this case, the present value of the final payment is:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-loan-level-payment.html ./knowl/xref/eqn-pv-many-future-payments.html">
+\begin{equation*}
+\dfrac{R}{(1+i)^N}=\dfrac{R}{(1+\frac{0.045}{12})^{348}}
+\end{equation*}
+</div>
+<div class="para">One can then solve for <span class="process-math">\(R\)</span> in the following equation to learn the value of the final payment:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eqn-loan-level-payment.html ./knowl/xref/eqn-pv-many-future-payments.html">
+\begin{equation*}
+453219.98=\dfrac{2334.05 \left((1+\frac{0.045}{12})^{347}-1\right)}{\frac{0.045}{12}\left(1+\frac{0.045}{12}\right)^{347}}+\dfrac{R}{(1+\frac{0.045}{12})^{348}}
+\end{equation*}
+</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#ex-refinance-lower-payments-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.4.6.1"><a href="#ex-refinance-lower-payments-4" title="Copy heading and permalink for Solution 8.4.6.1" aria-label="Copy heading and permalink for Solution 8.4.6.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.4.6: Refinancing with a Lower Interest Rate: Lowering Payments"><a href="#ex-refinance-lower-payments" title="Copy heading and permalink for Example 8.4.6: Refinancing with a Lower Interest Rate: Lowering Payments" aria-label="Copy heading and permalink for Example 8.4.6: Refinancing with a Lower Interest Rate: Lowering Payments">🔗</a></div></article></details><div class="para" id="subsec-loan-refinance-11">The previous example shows the most common use of refinancing a loan. But there are other reasons one might wish to refinance: gaining more money in the present, for example to have money to make home improvements, or to shorten the term for paying off the entire debt.<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-loan-refinance-12" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.4.7</span><span class="period">.</span><span class="space"> </span><span class="title">Refinancing with a Lower Interest Rate: Money for Home Improvement.</span>
+</h4></summary><article class="example example-like knowl__content"><div class="para" id="subsec-loan-refinance-12-2-1">Carlos, Jan, and Felix have changed their mind about what to do as they refinance their loan. As in <a href="sec-amortized-loans.html#ex-refinance-lower-payments" class="xref" data-knowl="./knowl/xref/ex-refinance-lower-payments.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 8.4.6: Refinancing with a Lower Interest Rate: Lowering Payments">Example 8.4.6</a> their current situation is this: They bought a house 11 years ago, and their 40-year loan with monthly payments was for $500,000. They found a rate of 6% compounded monthly. The level payments are $2751.07 with a final drop payment of $2747.49. The Rosethorn Credit Union is offering a monthly APR of 4.5% on monthly-payment loans with term length 30 years or less. The friends wish to refinance their loan at Rosethorn, keeping their monthly payments the same and also keeping their remaining number of payments the same. How much additional money will they receive now at refinancing, to use to improve their home?<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-12-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="subsec-loan-refinance-12-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="subsec-loan-refinance-12-3-1">$80,974.33<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-12-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Answer 8.4.7.1"><a href="#subsec-loan-refinance-12-3" title="Copy heading and permalink for Answer 8.4.7.1" aria-label="Copy heading and permalink for Answer 8.4.7.1">🔗</a></div>
+</div></details><details id="subsec-loan-refinance-12-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para logical" id="subsec-loan-refinance-12-4-1">
+<div class="para">As in <a href="sec-amortized-loans.html#ex-refinance-lower-payments" class="xref" data-knowl="./knowl/xref/ex-refinance-lower-payments.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 8.4.6: Refinancing with a Lower Interest Rate: Lowering Payments">Example 8.4.6</a>, the outstanding loan balance after 132 payments is $453,219.98. What remains is to determine the present value of the future payments, 347 of them being payments of $2751.07 with a final payment of $2747.49. The last payment arrives <span class="process-math">\((40)(12)-132=348\)</span> months in the future, and is thus worth:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex-refinance-lower-payments.html ./knowl/xref/eqn-pv-many-future-payments.html">
+\begin{equation*}
+\dfrac{2751.07}{(1+\frac{0.045}{12})^{348}}=746.86453
+\end{equation*}
+</div>
+<div class="para">which is $746.86 at the instant of refinancing. The value of the rest of the payments, all 347 of them, can be found using <a href="sec-time-value.html#eqn-pv-many-future-payments" class="xref" data-knowl="./knowl/xref/eqn-pv-many-future-payments.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 8.3.2">(8.3.2)</a>. This should yield $533,447.44 and so when combined the loan amount at the inception of this new loan is $534,194.31. When the outstanding loan balance is subtracted from this, to reflect paying off the original loan, the friends are left with $80,974.33 that can be spent on home improvements.</div>
+<div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-12-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" data-description="Solution 8.4.7.1"><a href="#subsec-loan-refinance-12-4" title="Copy heading and permalink for Solution 8.4.7.1" aria-label="Copy heading and permalink for Solution 8.4.7.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.4.7: Refinancing with a Lower Interest Rate: Money for Home Improvement"><a href="#subsec-loan-refinance-12" title="Copy heading and permalink for Example 8.4.7: Refinancing with a Lower Interest Rate: Money for Home Improvement" aria-label="Copy heading and permalink for Example 8.4.7: Refinancing with a Lower Interest Rate: Money for Home Improvement">🔗</a></div></article></details><details id="subsec-loan-refinance-13" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">8.4.8</span><span class="period">.</span><span class="space"> </span><span class="title">Refinancing with a Lower Interest Rate: End Debt Sooner.</span>
+</h4></summary><article class="example example-like knowl__content"><div class="para" id="subsec-loan-refinance-13-2-1"><div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-13-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="solutions">
+<details id="subsec-loan-refinance-13-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period">.</span></summary><div class="answer solution-like knowl__content">
+<div class="para" id="subsec-loan-refinance-13-3-1"><div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-13-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="autopermalink" data-description="Answer 8.4.8.1"><a href="#subsec-loan-refinance-13-3" title="Copy heading and permalink for Answer 8.4.8.1" aria-label="Copy heading and permalink for Answer 8.4.8.1">🔗</a></div>
+</div></details><details id="subsec-loan-refinance-13-4" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period">.</span></summary><div class="solution solution-like knowl__content">
+<div class="para" id="subsec-loan-refinance-13-4-1"><div class="autopermalink" data-description="Paragraph"><a href="#subsec-loan-refinance-13-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="autopermalink" data-description="Solution 8.4.8.1"><a href="#subsec-loan-refinance-13-4" title="Copy heading and permalink for Solution 8.4.8.1" aria-label="Copy heading and permalink for Solution 8.4.8.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" data-description="Example 8.4.8: Refinancing with a Lower Interest Rate: End Debt Sooner"><a href="#subsec-loan-refinance-13" title="Copy heading and permalink for Example 8.4.8: Refinancing with a Lower Interest Rate: End Debt Sooner" aria-label="Copy heading and permalink for Example 8.4.8: Refinancing with a Lower Interest Rate: End Debt Sooner">🔗</a></div></article></details><div class="autopermalink" data-description="Subsection 8.4.3: How and Why to Refinance a Loan"><a href="#subsec-loan-refinance" title="Copy heading and permalink for Subsection 8.4.3: How and Why to Refinance a Loan" aria-label="Copy heading and permalink for Subsection 8.4.3: How and Why to Refinance a Loan">🔗</a></div></section><div class="autopermalink" data-description="Section 8.4: Amortized Loans"><a href="#sec-amortized-loans" title="Copy heading and permalink for Section 8.4: Amortized Loans" aria-label="Copy heading and permalink for Section 8.4: Amortized Loans">🔗</a></div></section></div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec-time-value.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="ch-sets-logic-intersection.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" src="https://runestone.academy/runestone/static/images/RAIcon_cropped.png" alt="Runstone Academy logo"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" src="https://www.mathjax.org/badge/badge-square-2.png" alt="MathJax logo"></a>
+</div>
+</body>
+</html>
