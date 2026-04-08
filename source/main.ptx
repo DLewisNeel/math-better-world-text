@@ -250,7 +250,7 @@
               </me>
               This tells us that each child gets 0.6 of a cookie. What does this mean?
               We know it is less than a cookie and more than half a cookie. But how
-              do we say anything more carefully and more explicit than this?
+              do we say anything more explicit than this?
             </p>
             <p>
               If you found yourself saying, <q>That means 60% of a cookie,</q> then 
@@ -265,7 +265,8 @@
               does. This reflects our commitment to <xref ref="axiom-intuitive-math"/>. 
               In this case, the pattern to notice is that the number in the numerator
               (the top of the fraction) represents the number of objects we are 
-              intending to share, while the denominator is the number of people we are 
+              intending to share, while the number in the denominator 
+              (the bottom of the fraction) is the number of people we are 
               intending to share the objects amongst.
               <men>
                 \dfrac{\text{number of objects to distribute}}
@@ -446,9 +447,9 @@
           <exercises xml:id="exercises-percent">
             <exercise>
               <p>
-                Zendaya has 30 cookies to give away. There are 10 children who are
+                Zeno has 30 cookies to give away. There are 10 children who are
                 interested in eating cookies.
-                If Zendaya wants to distribute the cookies equally, how much cookie
+                If Zeno wants to distribute the cookies equally, how much cookie
                 does each child get? (Alternatively, what percent
                 of a cookie does each child get? Why would using percent be
                 somewhat strange here (though not wrong)?)
@@ -480,7 +481,63 @@
             
             <exercise>
               <p>
-                
+                Cat is about to pay for her meal, for which she has been
+                charged $24. She felt that the worker who took her order
+                and provided her food was friendly and did a great job.
+                She decides to tip 30%, an amount that is understood to 
+                communicate great appreciation for the work the worker
+                did. A tip is an amount added to the charge. How much money
+                does Cat give to the worker to cover both the bill for 
+                the food and the tip? (Hint: start by figuring out what
+                30% of $24 is.))
+              </p>
+            </exercise>
+
+            <exercise>
+              <p>
+                Cliff is about to pay for his meal. He lives in a city
+                that charges sales tax on food. The sales tax is an 
+                additional charge of 10.5% of the 
+                (pre-tip) cost of the meal.
+                Cliff would also like to give a tip to his server of 
+                22%, and he follows the convention that this 22% is 
+                based on the pre-tax cost of the meal. If Cliff's meal 
+                costs $19 before the tax and tip, how much does he
+                spend overall?
+              </p>
+            </exercise>
+            <exercise>
+              <p>
+                Glenda has found a wonderful sale! Whatever they buy,
+                when they go to the clerk to check out, they will be
+                granted 40% off! If Glenda brings clothes that have
+                a normal total price of $61.42 to the checkout counter,
+                how much will they end up paying? (Assume there is no
+                sales tax.)
+              </p>
+            </exercise>
+            <exercise>
+              <p>
+                Ed is taking advantage of a sale, 
+                30% off everything
+                in the craft store. The store is located in a city
+                and state with an 11% sales tax. The clerk will
+                compute the cost after the discount, and then add
+                the 11% tax. If Ed brings art supplies that have
+                original cost totaling $67, how much does he end 
+                up paying for the supplies?
+              </p>
+            </exercise>
+            <exercise>
+              <p>
+                Ed is taking advantage of a sale, 
+                30% off everything
+                in the craft store. The store is located in a city
+                and state with an 11% sales tax. The clerk will
+                compute the cost after the discount, and then add
+                the 11% tax. Ed has $100 cash that he can spend
+                on art supplies. What is the total (pre-discount)
+                cost of supplies he could purchase with his $100?
               </p>
             </exercise>
           </exercises>
