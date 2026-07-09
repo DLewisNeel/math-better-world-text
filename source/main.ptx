@@ -5074,7 +5074,35 @@
         <section xml:id="sec-gambling-history">
           <title>Fermat and Pascal: Fleeing the Cops</title>
           <p>
+            HISTORICAL EPISODE OF LETTER WRITING AROUND GAMBLING.
+          </p>
+        </section>
+
+        <section xml:id="sec-foundation-of-justice">
+          <title>Probability as Foundation of Justice</title>
+          <p>
+            We may take the situation suggested by Kimberlé
+            Crenshaw her early paper on intersectionality to describe
+            the importance, even the inescapability of probability
+            in analysis of situations of justice and injustice.
+            She considers the 
+          </p>
+          <p>
+            (Similar ideas have been introduced and explored in 
+            <xref ref="ch-sets-logic-intersection"/>. Here we develop 
+            them with attention to science, justice, thinking.)
+          </p>
+        </section>
+
+        <section xml:id="sec-foundation-of-science">
+          <title>Probability as Foundation of Science</title>
+          <p>
             
+          </p>
+          <p>
+            (Similar ideas have been introduced and explored in 
+            <xref ref="ch-sets-logic-intersection"/>. Here we develop 
+            them with attention to science, justice, thinking.)
           </p>
         </section>
 
